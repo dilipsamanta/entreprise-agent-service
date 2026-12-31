@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1010" width="1400" height="1010" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif"><title>Platform architecture on Kubernetes</title><desc>Layers from client apps and publishers through registry and gateways to agent workloads and shared services.</desc><defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f2937"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="a15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker><marker id="ab45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b45309"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c3aed"/></marker><marker id="ab91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker><marker id="a5b6575" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6575"/></marker></defs>
+<rect x="0" y="0" width="1400" height="1010" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="700" y="46" font-size="30" fill="#1f2937" font-weight="700" text-anchor="middle">How the platform fits together</text>
+<rect x="60" y="80" width="380" height="96" rx="12" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="250.0" y="116" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Publishing teams</text>
+<text x="250.0" y="144.0" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">Submit a package from their own CI</text>
+<rect x="860" y="80" width="480" height="96" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+<text x="1100.0" y="116" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Client apps</text>
+<text x="1100.0" y="144.0" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">Browse the registry, then call through the gateway</text>
+<rect x="30" y="225" width="1340" height="755" rx="18" fill="#fbfcfe" stroke="#5b6575" stroke-width="2" stroke-dasharray="10 7"/>
+<text x="1340" y="254" font-size="17" fill="#5b6575" font-weight="700" text-anchor="end">KUBERNETES PLATFORM</text>
+<rect x="60" y="270" width="620" height="270" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="80" y="300" font-size="17" fill="#2563eb" font-weight="700" text-anchor="start">CONTROL PLANE: what exists and who may use it</text>
+<rect x="80" y="318" width="280" height="92" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<text x="220.0" y="354" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Publishing pipeline</text>
+<text x="220.0" y="382.0" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">validate, scan, sign</text>
+<rect x="380" y="318" width="280" height="92" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<text x="520.0" y="354" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Evaluation service</text>
+<text x="520.0" y="382.0" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">runs the test sets</text>
+<rect x="80" y="430" width="280" height="92" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<text x="220.0" y="466" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Registry</text>
+<text x="220.0" y="494.0" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">items, versions, scores, cost</text>
+<rect x="380" y="430" width="280" height="92" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<text x="520.0" y="466" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Access and policy</text>
+<text x="520.0" y="494.0" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">approvals, budgets</text>
+<path d="M361 364H379" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" marker-end="url(#a2563eb)"/>
+<path d="M520 411V420H220V429" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" marker-end="url(#a2563eb)"/>
+<rect x="860" y="270" width="480" height="270" rx="14" fill="#f8fafc" stroke="#1f2937" stroke-width="3"/>
+<text x="880" y="300" font-size="17" fill="#1f2937" font-weight="700" text-anchor="start">AGENT GATEWAY: the only way in</text>
+<rect x="880" y="318" width="210" height="92" rx="12" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+<text x="985.0" y="354" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Identity</text>
+<text x="985.0" y="382.0" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">app and end user</text>
+<rect x="1110" y="318" width="210" height="92" rx="12" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+<text x="1215.0" y="354" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Authorization</text>
+<text x="1215.0" y="382.0" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">approved apps only</text>
+<rect x="880" y="430" width="210" height="92" rx="12" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+<text x="985.0" y="466" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Limits</text>
+<text x="985.0" y="494.0" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">rate, depth, spend</text>
+<rect x="1110" y="430" width="210" height="92" rx="12" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+<text x="1215.0" y="466" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Metering</text>
+<text x="1215.0" y="494.0" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">usage per call</text>
+<path d="M250 178V266" fill="none" stroke="#15803d" stroke-width="4" stroke-linejoin="round" marker-end="url(#a15803d)"/>
+<text x="266" y="208" font-size="17" fill="#15803d" font-weight="700" text-anchor="start">publish</text>
+<path d="M1100 178V266" fill="none" stroke="#b45309" stroke-width="4" stroke-linejoin="round" marker-end="url(#ab45309)"/>
+<text x="1116" y="208" font-size="17" fill="#b45309" font-weight="700" text-anchor="start">call</text>
+<path d="M856 128H620V266" fill="none" stroke="#b45309" stroke-width="3" stroke-linejoin="round" marker-end="url(#ab45309)" stroke-dasharray="8 6"/>
+<text x="740" y="118" font-size="17" fill="#b45309" font-weight="700" text-anchor="middle">discover</text>
+<path d="M684 476H854" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" marker-end="url(#a2563eb)"/>
+<text x="769" y="464" font-size="17" fill="#2563eb" font-weight="700" text-anchor="middle">rules</text>
+<rect x="60" y="596" width="1280" height="150" rx="14" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="80" y="626" font-size="17" fill="#15803d" font-weight="700" text-anchor="start">RUNTIME: one isolated namespace per app</text>
+<rect x="80" y="642" width="400" height="86" rx="12" fill="#fff" stroke="#15803d" stroke-width="2"/>
+<g fill="#15803d"><rect x="104" y="673" width="44" height="32" rx="8"/><rect x="124" y="665" width="4" height="9"/><circle cx="126" cy="664" r="4"/></g><circle cx="118" cy="687" r="5" fill="#fff"/><circle cx="134" cy="687" r="5" fill="#fff"/><rect x="117" y="696" width="18" height="3" fill="#fff"/>
+<text x="170" y="680" font-size="20" fill="#1f2937" font-weight="700" text-anchor="start">Billing agent</text>
+<text x="170" y="706" font-size="17" fill="#5b6575" font-weight="400" text-anchor="start">Finance BU</text>
+<rect x="500" y="642" width="400" height="86" rx="12" fill="#fff" stroke="#15803d" stroke-width="2"/>
+<rect x="541" y="663" width="10" height="44" rx="2" fill="#15803d" transform="rotate(0 546 685)"/>
+<rect x="541" y="663" width="10" height="44" rx="2" fill="#15803d" transform="rotate(45 546 685)"/>
+<rect x="541" y="663" width="10" height="44" rx="2" fill="#15803d" transform="rotate(90 546 685)"/>
+<rect x="541" y="663" width="10" height="44" rx="2" fill="#15803d" transform="rotate(135 546 685)"/>
+<circle cx="546" cy="685" r="16" fill="#15803d"/><circle cx="546" cy="685" r="7" fill="#fff"/>
+<text x="590" y="680" font-size="20" fill="#1f2937" font-weight="700" text-anchor="start">Order lookup tool</text>
+<text x="590" y="706" font-size="17" fill="#5b6575" font-weight="400" text-anchor="start">Retail BU</text>
+<rect x="920" y="642" width="400" height="86" rx="12" fill="#fff" stroke="#15803d" stroke-width="2"/>
+<g fill="#15803d"><rect x="944" y="673" width="44" height="32" rx="8"/><rect x="964" y="665" width="4" height="9"/><circle cx="966" cy="664" r="4"/></g><circle cx="958" cy="687" r="5" fill="#fff"/><circle cx="974" cy="687" r="5" fill="#fff"/><rect x="957" y="696" width="18" height="3" fill="#fff"/>
+<text x="1010" y="680" font-size="20" fill="#1f2937" font-weight="700" text-anchor="start">Dispute agent</text>
+<text x="1010" y="706" font-size="17" fill="#5b6575" font-weight="400" text-anchor="start">Finance BU</text>
+<path d="M1100 542V592" fill="none" stroke="#1f2937" stroke-width="4" stroke-linejoin="round" marker-end="url(#a1f2937)"/>
+<text x="1116" y="575" font-size="17" fill="#1f2937" font-weight="700" text-anchor="start">route</text>
+<path d="M700 748V800" fill="none" stroke="#5b6575" stroke-width="4" stroke-linejoin="round" marker-end="url(#a5b6575)"/>
+<text x="716" y="780" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">agents reach models and tools only through the gateways</text>
+<rect x="60" y="804" width="248" height="96" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="184.0" y="840" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Model gateway</text>
+<text x="184.0" y="868.0" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">keys, routing, token cost</text>
+<rect x="318" y="804" width="248" height="96" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="442.0" y="840" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Tool gateway</text>
+<text x="442.0" y="868.0" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">allowed tools only</text>
+<rect x="576" y="804" width="248" height="96" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="700.0" y="840" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">State and queue</text>
+<text x="700.0" y="868.0" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">sessions, long tasks</text>
+<rect x="834" y="804" width="248" height="96" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="958.0" y="840" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Observability</text>
+<text x="958.0" y="868.0" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">traces, logs, quality</text>
+<rect x="1092" y="804" width="248" height="96" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="1216.0" y="840" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Cost ledger</text>
+<text x="1216.0" y="868.0" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">to existing chargeback</text>
+<text x="700" y="944" font-size="18" fill="#1f2937" font-weight="600" text-anchor="middle">Skills are the exception: clients download them and run them inside their own agent, so they do not pass through the gateway.</text>
+</svg>

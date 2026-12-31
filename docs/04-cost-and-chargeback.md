@@ -1,0 +1,80 @@
+# 4. Cost and chargeback
+
+[Home](../README.md) · Previous: [Registry and evaluation](03-registry-and-evaluation.md) · Next: [Security and governance](05-security-and-governance.md)
+
+BUs are already charged for shared services. The marketplace doesn't need its own billing system. It supplies accurate usage records to the existing process.
+
+## When clients see cost
+
+| When | What they see |
+|---|---|
+| **Before** | Typical and high-end cost per call, shown in the registry |
+| **During** | A spending limit per call or task, and the actual cost returned with the result |
+| **After** | Monthly spend by app, BU, provider, and item |
+
+## Following one request
+
+![A $0.12 request broken down into a receipt and a settlement between three BUs](images/cost.svg)
+
+**The app that starts the request pays for all of it.** The Support assistant called only the Billing agent, but that agent also used a Retail tool. The client's receipt includes both, with a breakdown.
+
+This works because the gateway attaches the starting app's identity and a tracking ID to the request, and they travel with every further call. The gateways record usage, so no agent reports its own cost.
+
+## Avoiding double charging
+
+This is the most important point for finance. The existing process most likely bills the BU that *owns* a resource. In the example, Finance and Retail have already paid $0.10 and $0.02 for running their items. Simply charging Customer Care another $0.12 would count the same cost twice.
+
+Each charge to a client therefore needs a matching credit to the provider:
+
+| BU | Already paid | Adjustment | Final cost |
+|---|---:|---:|---:|
+| Customer Care (client) | $0.00 | +$0.12 | **$0.12** |
+| Finance (provider) | $0.10 | −$0.10 | **$0.00** |
+| Retail (provider) | $0.02 | −$0.02 | **$0.00** |
+| **Organization** | **$0.12** | **$0.00** | **$0.12** |
+
+Adjustments must always add up to zero, which gives finance a simple monthly check.
+
+If model usage is billed to one central account instead, that part can be charged straight to the client with no provider credit.
+
+## What is included
+
+| Cost | How it is calculated | Who pays (proposed) |
+|---|---|---|
+| Model usage | Measured per call | Client |
+| Compute while serving a call | Estimated share based on usage | Client |
+| Paid external services | Measured per call where possible | Client |
+| Calls to other items | Added from each item's own record | Client |
+| Idle capacity | Total cost minus the share used by calls | Provider |
+| Shared platform (registry, gateway, test runs) | Total platform cost | Central funding at first |
+| Skills | Part of the client's own model usage | Client, already in its own costs |
+
+Leaving idle cost with the provider encourages teams to scale down when nobody is calling.
+
+## Failed calls
+
+| Situation | Proposed rule |
+|---|---|
+| Rejected by the gateway | No charge |
+| Provider or platform error | Provider bears the cost |
+| Completed, but the answer wasn't useful | Client pays |
+| Stopped at the client's spending limit | Client pays for usage up to that point |
+
+"Not useful" is hard to judge call by call. Instead, the registry shows **cost per successful task**, so inefficient items stand out.
+
+## Budgets
+
+- Each approved client has a monthly budget for each item, with alerts before the limit.
+- A BU can set an overall ceiling across its apps.
+- When a budget runs out, new calls stop unless the BU has chosen to receive warnings only.
+- Limits apply across the whole chain, so one request can't trigger unlimited further calls.
+
+A running call can slightly exceed its limit, because some costs are only known once a step finishes.
+
+## Moving toward chargeback
+
+1. **Report only, for one or two months.** Publish the numbers, compare them with real invoices, and move no money.
+2. **Agree on the rules.** Settle the acceptable difference from invoices, who absorbs it, and how disputes work.
+3. **Charge at actual cost.** Send monthly totals to the existing process, and keep call-level detail for disputes.
+
+Fixed prices could come later. They are easier for clients to budget, but the provider takes the risk of expensive requests. Markup isn't proposed. If BUs are separate legal entities, finance and tax specialists should review any cross-BU charges first.

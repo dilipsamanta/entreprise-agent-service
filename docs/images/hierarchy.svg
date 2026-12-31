@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 640" width="1400" height="640" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif"><title>Organization hierarchy</title><desc>Organization contains business units, which contain apps. Apps own published items and consume items from other apps.</desc><defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f2937"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="a15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker><marker id="ab45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b45309"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c3aed"/></marker><marker id="ab91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker><marker id="a5b6575" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6575"/></marker></defs>
+<rect x="0" y="0" width="1400" height="640" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="700" y="46" font-size="30" fill="#1f2937" font-weight="700" text-anchor="middle">The App is the unit of identity, ownership and cost</text>
+<rect x="550" y="75" width="300" height="70" rx="12" fill="#1f2937" stroke="#1f2937" stroke-width="2"/>
+<text x="700" y="119" font-size="24" fill="#fff" font-weight="700" text-anchor="middle">Organization</text>
+<path d="M700 145V180H240V210" fill="none" stroke="#5b6575" stroke-width="3"/>
+<rect x="90" y="210" width="300" height="64" rx="12" fill="#b45309" stroke="#b45309" stroke-width="2"/>
+<text x="240" y="250" font-size="22" fill="#fff" font-weight="700" text-anchor="middle">Customer Care BU</text>
+<path d="M240 274V300H137V326" fill="none" stroke="#5b6575" stroke-width="3"/>
+<rect x="40" y="326" width="194" height="60" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+<text x="137" y="363" font-size="18" fill="#1f2937" font-weight="600" text-anchor="middle">Support assistant</text>
+<path d="M240 274V300H343V326" fill="none" stroke="#5b6575" stroke-width="3"/>
+<rect x="246" y="326" width="194" height="60" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+<text x="343" y="363" font-size="18" fill="#1f2937" font-weight="600" text-anchor="middle">Call center portal</text>
+<path d="M700 145V180H700V210" fill="none" stroke="#5b6575" stroke-width="3"/>
+<rect x="550" y="210" width="300" height="64" rx="12" fill="#15803d" stroke="#15803d" stroke-width="2"/>
+<text x="700" y="250" font-size="22" fill="#fff" font-weight="700" text-anchor="middle">Finance BU</text>
+<path d="M700 274V300H597V326" fill="none" stroke="#5b6575" stroke-width="3"/>
+<rect x="500" y="326" width="194" height="60" rx="12" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="597" y="363" font-size="18" fill="#1f2937" font-weight="600" text-anchor="middle">Billing app</text>
+<path d="M700 274V300H803V326" fill="none" stroke="#5b6575" stroke-width="3"/>
+<rect x="706" y="326" width="194" height="60" rx="12" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="803" y="363" font-size="18" fill="#1f2937" font-weight="600" text-anchor="middle">Finance dashboard</text>
+<path d="M700 145V180H1160V210" fill="none" stroke="#5b6575" stroke-width="3"/>
+<rect x="1010" y="210" width="300" height="64" rx="12" fill="#2563eb" stroke="#2563eb" stroke-width="2"/>
+<text x="1160" y="250" font-size="22" fill="#fff" font-weight="700" text-anchor="middle">Retail BU</text>
+<path d="M1160 274V300H1057V326" fill="none" stroke="#5b6575" stroke-width="3"/>
+<rect x="960" y="326" width="194" height="60" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="1057" y="363" font-size="18" fill="#1f2937" font-weight="600" text-anchor="middle">Orders app</text>
+<path d="M1160 274V300H1263V326" fill="none" stroke="#5b6575" stroke-width="3"/>
+<rect x="1166" y="326" width="194" height="60" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="1263" y="363" font-size="18" fill="#1f2937" font-weight="600" text-anchor="middle">Store app</text>
+<path d="M597 386V440" fill="none" stroke="#15803d" stroke-width="4" stroke-linejoin="round" marker-end="url(#a15803d)"/>
+<text x="612" y="420" font-size="17" fill="#15803d" font-weight="600" text-anchor="start">owns</text>
+<rect x="500" y="446" width="194" height="64" rx="12" fill="#fff" stroke="#15803d" stroke-width="2"/>
+<g fill="#15803d"><rect x="512" y="466" width="44" height="32" rx="8"/><rect x="532" y="458" width="4" height="9"/><circle cx="534" cy="457" r="4"/></g><circle cx="526" cy="480" r="5" fill="#fff"/><circle cx="542" cy="480" r="5" fill="#fff"/><rect x="525" y="489" width="18" height="3" fill="#fff"/>
+<text x="566" y="485" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">Billing agent</text>
+<path d="M1057 386V440" fill="none" stroke="#2563eb" stroke-width="4" stroke-linejoin="round" marker-end="url(#a2563eb)"/>
+<text x="1072" y="420" font-size="17" fill="#2563eb" font-weight="600" text-anchor="start">owns</text>
+<rect x="960" y="446" width="200" height="64" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<rect x="989" y="456" width="10" height="44" rx="2" fill="#2563eb" transform="rotate(0 994 478)"/>
+<rect x="989" y="456" width="10" height="44" rx="2" fill="#2563eb" transform="rotate(45 994 478)"/>
+<rect x="989" y="456" width="10" height="44" rx="2" fill="#2563eb" transform="rotate(90 994 478)"/>
+<rect x="989" y="456" width="10" height="44" rx="2" fill="#2563eb" transform="rotate(135 994 478)"/>
+<circle cx="994" cy="478" r="16" fill="#2563eb"/><circle cx="994" cy="478" r="7" fill="#fff"/>
+<text x="1026" y="485" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">Order lookup</text>
+<path d="M137 386V478H494" fill="none" stroke="#b45309" stroke-width="4" stroke-linejoin="round" marker-end="url(#ab45309)"/>
+<text x="300" y="466" font-size="17" fill="#b45309" font-weight="600" text-anchor="middle">calls, after approval</text>
+<path d="M694 478H954" fill="none" stroke="#15803d" stroke-width="4" stroke-linejoin="round" marker-end="url(#a15803d)"/>
+<text x="824" y="466" font-size="17" fill="#15803d" font-weight="600" text-anchor="middle">calls, after approval</text>
+<rect x="40" y="548" width="1320" height="62" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="700" y="587" font-size="20" fill="#1f2937" font-weight="600" text-anchor="middle">Costs roll up:  App  →  BU  →  Organization.   The same tree drives access, budgets and reporting.</text>
+</svg>

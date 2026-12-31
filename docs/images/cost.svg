@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif"><title>Cost of one cross-BU call</title><desc>Support assistant calls Billing agent, which calls Order lookup. The originating app pays 12 cents; providers are credited.</desc><defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f2937"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="a15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker><marker id="ab45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b45309"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c3aed"/></marker><marker id="ab91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker><marker id="a5b6575" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6575"/></marker></defs>
+<rect x="0" y="0" width="1400" height="820" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="700" y="46" font-size="30" fill="#1f2937" font-weight="700" text-anchor="middle">Following the cost of one question</text>
+<text x="700" y="80" font-size="20" fill="#5b6575" font-weight="400" text-anchor="middle">A customer asks: “Why was I charged twice for my order?”</text>
+<rect x="50" y="112" width="340" height="150" rx="14" fill="#fffbeb" stroke="#b45309" stroke-width="3"/>
+<rect x="72" y="158" width="60" height="40" rx="4" fill="#b45309"/><rect x="77" y="163" width="50" height="30" fill="#fff"/><rect x="82" y="169" width="26" height="4" fill="#b45309"/><rect x="82" y="177" width="38" height="4" fill="#b45309" opacity=".5"/><rect x="97" y="198" width="10" height="8" fill="#b45309"/><rect x="87" y="205" width="30" height="4" fill="#b45309"/>
+<text x="150" y="150" font-size="17" fill="#5b6575" font-weight="400" text-anchor="start">Customer Care BU</text>
+<text x="150" y="182" font-size="22" fill="#1f2937" font-weight="700" text-anchor="start">Support assistant</text>
+<text x="150" y="220" font-size="20" fill="#b45309" font-weight="700" text-anchor="start">Starts the request</text>
+<rect x="530" y="112" width="340" height="150" rx="14" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+<g fill="#15803d"><rect x="552" y="168" width="44" height="32" rx="8"/><rect x="572" y="160" width="4" height="9"/><circle cx="574" cy="159" r="4"/></g><circle cx="566" cy="182" r="5" fill="#fff"/><circle cx="582" cy="182" r="5" fill="#fff"/><rect x="565" y="191" width="18" height="3" fill="#fff"/>
+<text x="630" y="150" font-size="17" fill="#5b6575" font-weight="400" text-anchor="start">Finance BU</text>
+<text x="630" y="182" font-size="22" fill="#1f2937" font-weight="700" text-anchor="start">Billing agent</text>
+<text x="630" y="220" font-size="20" fill="#15803d" font-weight="700" text-anchor="start">Uses $0.10</text>
+<rect x="1010" y="112" width="340" height="150" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+<rect x="1049" y="158" width="10" height="44" rx="2" fill="#2563eb" transform="rotate(0 1054 180)"/>
+<rect x="1049" y="158" width="10" height="44" rx="2" fill="#2563eb" transform="rotate(45 1054 180)"/>
+<rect x="1049" y="158" width="10" height="44" rx="2" fill="#2563eb" transform="rotate(90 1054 180)"/>
+<rect x="1049" y="158" width="10" height="44" rx="2" fill="#2563eb" transform="rotate(135 1054 180)"/>
+<circle cx="1054" cy="180" r="16" fill="#2563eb"/><circle cx="1054" cy="180" r="7" fill="#fff"/>
+<text x="1110" y="150" font-size="17" fill="#5b6575" font-weight="400" text-anchor="start">Retail BU</text>
+<text x="1110" y="182" font-size="22" fill="#1f2937" font-weight="700" text-anchor="start">Order lookup tool</text>
+<text x="1110" y="220" font-size="20" fill="#2563eb" font-weight="700" text-anchor="start">Uses $0.02</text>
+<path d="M394 187H524" fill="none" stroke="#b45309" stroke-width="4" stroke-linejoin="round" marker-end="url(#ab45309)"/>
+<text x="459" y="172" font-size="17" fill="#b45309" font-weight="700" text-anchor="middle">call</text>
+<path d="M874 187H1004" fill="none" stroke="#15803d" stroke-width="4" stroke-linejoin="round" marker-end="url(#a15803d)"/>
+<text x="939" y="172" font-size="17" fill="#15803d" font-weight="700" text-anchor="middle">call</text>
+<rect x="50" y="288" width="1300" height="52" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="700" y="321" font-size="19" fill="#1f2937" font-weight="600" text-anchor="middle">The gateway passes along who started the request, so every step is charged to the Support assistant</text>
+<rect x="50" y="372" width="560" height="410" rx="8" fill="#fff" stroke="#1f2937" stroke-width="3"/>
+<text x="330" y="410" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">RECEIPT FOR THIS REQUEST</text>
+<text x="330" y="436" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">Charged to: Customer Care BU, Support assistant</text>
+<text x="80" y="490" font-size="20" fill="#1f2937" font-weight="400" text-anchor="start">Billing agent: model usage</text>
+<text x="580" y="490" font-size="20" fill="#1f2937" font-weight="600" text-anchor="end">$0.09</text>
+<text x="80" y="536" font-size="20" fill="#1f2937" font-weight="400" text-anchor="start">Billing agent: compute</text>
+<text x="580" y="536" font-size="20" fill="#1f2937" font-weight="600" text-anchor="end">$0.01</text>
+<text x="80" y="582" font-size="20" fill="#1f2937" font-weight="400" text-anchor="start">Order lookup tool</text>
+<text x="580" y="582" font-size="20" fill="#1f2937" font-weight="600" text-anchor="end">$0.02</text>
+<path d="M80 608H580" stroke="#1f2937" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="80" y="650" font-size="25" fill="#1f2937" font-weight="700" text-anchor="start">Total</text>
+<text x="580" y="650" font-size="25" fill="#1f2937" font-weight="700" text-anchor="end">$0.12</text>
+<text x="80" y="698.0" font-size="17" fill="#5b6575" font-weight="400" text-anchor="start">The assistant’s own model usage is already</text>
+<text x="80" y="720.95" font-size="17" fill="#5b6575" font-weight="400" text-anchor="start">in its own costs, so it is not shown here.</text>
+<rect x="660" y="372" width="690" height="410" rx="14" fill="#f5f3ff" stroke="#7c3aed" stroke-width="3"/>
+<text x="1005" y="410" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">HOW IT SETTLES BETWEEN BUs</text>
+<text x="1005" y="436" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">Providers already paid the bill, so they get the money back</text>
+<text x="690" y="486" font-size="17" fill="#7c3aed" font-weight="700" text-anchor="start"></text>
+<text x="1040" y="486" font-size="17" fill="#7c3aed" font-weight="700" text-anchor="end">Already paid</text>
+<text x="1195" y="486" font-size="17" fill="#7c3aed" font-weight="700" text-anchor="end">Adjustment</text>
+<text x="1325" y="486" font-size="17" fill="#7c3aed" font-weight="700" text-anchor="end">Final cost</text>
+<text x="690" y="532" font-size="20" fill="#1f2937" font-weight="400" text-anchor="start">Customer Care BU</text>
+<text x="1040" y="532" font-size="20" fill="#1f2937" font-weight="400" text-anchor="end">$0.00</text>
+<text x="1195" y="532" font-size="20" fill="#1f2937" font-weight="400" text-anchor="end">+$0.12</text>
+<text x="1325" y="532" font-size="20" fill="#1f2937" font-weight="700" text-anchor="end">$0.12</text>
+<text x="690" y="580" font-size="20" fill="#1f2937" font-weight="400" text-anchor="start">Finance BU</text>
+<text x="1040" y="580" font-size="20" fill="#1f2937" font-weight="400" text-anchor="end">$0.10</text>
+<text x="1195" y="580" font-size="20" fill="#1f2937" font-weight="400" text-anchor="end">−$0.10</text>
+<text x="1325" y="580" font-size="20" fill="#1f2937" font-weight="700" text-anchor="end">$0.00</text>
+<text x="690" y="628" font-size="20" fill="#1f2937" font-weight="400" text-anchor="start">Retail BU</text>
+<text x="1040" y="628" font-size="20" fill="#1f2937" font-weight="400" text-anchor="end">$0.02</text>
+<text x="1195" y="628" font-size="20" fill="#1f2937" font-weight="400" text-anchor="end">−$0.02</text>
+<text x="1325" y="628" font-size="20" fill="#1f2937" font-weight="700" text-anchor="end">$0.00</text>
+<path d="M690 644H1325" stroke="#7c3aed" stroke-width="2"/>
+<text x="690" y="676" font-size="20" fill="#1f2937" font-weight="700" text-anchor="start">Organization</text>
+<text x="1040" y="676" font-size="20" fill="#1f2937" font-weight="700" text-anchor="end">$0.12</text>
+<text x="1195" y="676" font-size="20" fill="#1f2937" font-weight="700" text-anchor="end">$0.00</text>
+<text x="1325" y="676" font-size="20" fill="#1f2937" font-weight="700" text-anchor="end">$0.12</text>
+<text x="1005" y="746" font-size="18" fill="#7c3aed" font-weight="700" text-anchor="middle">Adjustments always add up to zero, so nothing is charged twice</text>
+</svg>
