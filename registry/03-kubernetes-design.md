@@ -10,22 +10,24 @@
 
 | Component | Job |
 |---|---|
-| **Registry** | Web page and API for records, approvals, and search |
+| **Registry** | Web page and API for records, conditions, and search |
 | **Database** | PostgreSQL, holding records and their full history |
 | **Evaluation runner** | Runs test sets as isolated Kubernetes jobs |
 | **Route controller** | Watches the registry, then creates and removes gateway routes and rules |
-| **agentgateway** | Carries every call between agents, and from agents to tools |
+| **agentgateway** | Carries every call from clients and agents to other agents and tools |
 
-## Following one call
+## Following one request
 
-In the diagram, the Support assistant needs help with a billing question.
+In the diagram, the Support assistant needs billing and order information.
 
 1. The **Support assistant** calls the Billing agent's address on agentgateway.
-2. The gateway confirms the caller's identity and approval, then forwards the call to the **Billing agent** using A2A.
-3. The Billing agent needs an order, so it calls agentgateway again.
-4. The gateway makes the same checks for *this* caller, then forwards the call to **Order lookup** using MCP.
+2. The gateway confirms who is calling and that the conditions are met, then forwards the call to the **Billing agent** using A2A.
+3. The assistant calls Order lookup's address on the same gateway.
+4. The gateway checks **Order lookup's own conditions**, then forwards the call to it using MCP.
 
-If Order lookup were an agent instead of a tool, step 4 would work the same way, using A2A. No agent ever needs another agent's direct address.
+The assistant combines the answers. It can also make both calls at the same time.
+
+An agent that calls another agent or tool follows exactly the same path. To the gateway, it is one more caller that must meet the conditions. Nobody ever needs another agent's direct address.
 
 ## Making the rule unavoidable
 
@@ -60,7 +62,7 @@ Labels are for grouping, not for proving identity. The gateway identifies a call
 
 ## From record to route
 
-For each approved version, the controller creates resources like these. They are based on agentgateway's documentation and **haven't been tested**.
+For each registered version, the controller creates resources like these. They are based on agentgateway's documentation and **haven't been tested**.
 
 ```yaml
 # Where the agent runs
@@ -96,11 +98,11 @@ spec:
           kind: AgentgatewayBackend
           name: billing-agent
 ---
-# Who may call it, taken from the registry's approvals
+# The owner's conditions, taken from the registry record
 apiVersion: agentgateway.dev/v1alpha1
 kind: AgentgatewayPolicy
 metadata:
-  name: billing-agent-callers
+  name: billing-agent-conditions
   namespace: billing-app
 spec:
   targetRefs:
@@ -109,30 +111,35 @@ spec:
       name: billing-agent
   traffic:
     authorization:
-      action: Allow
+      action: Require
       policy:
         matchExpressions:
-          - 'source.spiffeId == "spiffe://example.org/ns/support-assistant/sa/support-assistant"'
+          - 'jwt.caller_stage == "production"'
+          - '"billing.read" in jwt.permissions'
 ```
+
+The rule names **conditions, not clients**, so nothing changes here when a new client starts calling.
+
+The values come from a signed pass that each caller must present. The platform fills in `caller_stage` from the registry, so a caller can't claim to be in production when it isn't. These rules are safe only together with the [pass checks in the Identity design](../identity/03-kubernetes-design.md#checks-at-the-gateway).
 
 MCP tools use the same pattern with an `mcp` backend, and access can be limited to individual tools. The documentation says all tool access is allowed by default, so the controller must always create a rule.
 
 ## Caller identity
 
-Each agent gets its own Kubernetes service account and a certificate-based identity in the **SPIFFE** format. agentgateway documents SPIFFE client certificates and can use the caller's ID in its rules, as shown above.
+Each client app and agent gets its own Kubernetes service account and a certificate-based identity in the **SPIFFE** format. agentgateway documents SPIFFE client certificates and can use the caller's ID in its rules.
 
 This keeps two questions separate:
 
-- the **certificate** proves *which agent is calling*
+- the **certificate** proves *which app or agent is calling*
 - a **token** carries *who it is acting for*
 
-Production and test copies of an agent need different service accounts. Otherwise the gateway can't tell them apart, and the stage rules can't work.
+Production and test copies need different service accounts. Otherwise the gateway can't tell them apart, and the stage rules can't work.
 
 ## Applying the stage rules
 
-The controller applies the rules from [Stages and discovery](02-stages-and-discovery.md#which-stages-may-call-which) when it builds each list of allowed callers. A production agent is never added to an experimental agent's list, so the gateway blocks the call without needing to understand stages.
+The [stage rules](02-stages-and-discovery.md#which-stages-may-call-which) are enforced in the same way as the owner's conditions. The caller's stage is written in its pass, and the controller adds a stage check to every route. An owner can't remove it.
 
-When a stage or approval changes, the controller updates the affected routes. For urgent blocks, the delay between a decision and its enforcement should be measured and have a target.
+When an item's stage or conditions change, the controller updates its rules. To block a caller urgently, it adds a rule that refuses that caller's certificate. For such blocks, the delay between a decision and its enforcement should be measured and have a target.
 
 ## Internal and outside traffic
 
@@ -145,7 +152,7 @@ It is tempting to make each record a custom resource. A mix works better:
 
 | Database | Kubernetes resources |
 |---|---|
-| Records, evaluation history, approvals, usage | Deployments, routes, and access rules |
+| Records, evaluation history, conditions, usage | Deployments, routes, and access rules |
 | Needs search, reports, and years of history | Needs to match what is running now |
 | Can cover several clusters | Belongs to one cluster |
 
@@ -153,7 +160,7 @@ It is tempting to make each record a custom resource. A mix works better:
 
 | Failure | Effect |
 |---|---|
-| **Registry or database down** | No search, registration, or approval changes. Existing calls continue. |
+| **Registry or database down** | No search, registration, or changes to conditions. Existing calls continue. |
 | **Controller down** | Existing routes stay. Changes wait, *including urgent blocks*, so there must be a manual way to block an agent. |
 | **Gateway down** | Calls between agents stop. Run several copies across zones. |
 | **Record and cluster disagree** | The controller restores the registry's version and raises an alert. |

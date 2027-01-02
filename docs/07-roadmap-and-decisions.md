@@ -18,14 +18,14 @@ The plan is to prove that teams want this before building the full platform. Eac
 
 - Two providers and one client, using real requests in a controlled setting
 - A simple registry, one gateway, single sign-on, tracing, and usage records
-- Manual approvals and a Helm template
+- Access conditions checked by the gateway, and a Helm template
 - A trial of agentregistry and agentgateway against our needs
 
 **Move on when** the client solves its problem, and we can trace and price every request.
 
 ### Phase 2: Make it self-service
 
-- Publishing pipeline, platform-run evaluations, and access requests
+- Publishing pipeline, platform-run evaluations, and self-service access conditions
 - Budgets, spending limits, and cost reports without moving money
 - A few more teams, including some that weren't involved in the design
 
@@ -34,7 +34,7 @@ The plan is to prove that teams want this before building the full platform. Eac
 ### Phase 3: Open to all BUs
 
 - Chargeback through the existing process
-- Approved agent-to-agent calls
+- Combined agents that call other agents, where several clients need them
 - "Proven in production" status, stronger sandboxing, and agreed support levels
 
 There are no dates yet. They depend on the pilot teams and the size of the platform team.
@@ -48,7 +48,8 @@ There are no dates yet. They depend on the pilot teams and the size of the platf
 | **We build too much too early** | Platform work without a client | Keep the phase tests strict |
 | **Providers are swamped by support requests** | Slow responses | Publish support levels, and let owners limit clients |
 | **Finance doesn't trust the numbers** | Unexplained gaps from invoices | Report only until they match |
-| **Approvals take too long** | Teams build workarounds | Approve low-risk items automatically |
+| **Access conditions are too loose** | Unexpected callers or data use | Strict defaults, and a security review for sensitive items |
+| **Access conditions are too strict** | Teams build workarounds | Show owners how many callers were refused, and why |
 | **An open-source project stalls** | Few releases or maintainers | Rely on open protocols so parts can be replaced |
 
 ## Open decisions
@@ -65,6 +66,7 @@ There are no dates yet. They depend on the pilot teams and the size of the platf
 | 8 | How much notice before a version is retired? | 90 days | Marketplace council |
 | 9 | Do we reuse agentregistry or build a registry? | Trial it in Phase 1 | Platform team |
 | 10 | Do non-developers need to build agents? | Not in the first release | Sponsor |
+| 11 | Which items need owner approval as a condition? | Only those that move money, change data, or expose very sensitive data | Security, provider teams |
 
 ## Next step
 

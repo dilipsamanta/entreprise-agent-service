@@ -27,7 +27,7 @@
 <text x="340" y="503" font-size="20" fill="#1f2937" font-weight="600" text-anchor="start">Registered?</text>
 <rect x="542" y="460" width="246" height="72" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
 <circle cx="578" cy="496" r="13" fill="#15803d"/><path d="M573 496l4 4l7 -8" fill="none" stroke="#fff" stroke-width="2.6"/>
-<text x="602" y="503" font-size="20" fill="#1f2937" font-weight="600" text-anchor="start">Approved?</text>
+<text x="602" y="503" font-size="20" fill="#1f2937" font-weight="600" text-anchor="start">Conditions met?</text>
 <rect x="804" y="460" width="246" height="72" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
 <circle cx="840" cy="496" r="13" fill="#15803d"/><path d="M835 496l4 4l7 -8" fill="none" stroke="#fff" stroke-width="2.6"/>
 <text x="864" y="503" font-size="20" fill="#1f2937" font-weight="600" text-anchor="start">Stage allowed?</text>
@@ -53,23 +53,23 @@
 <circle cx="1046" cy="780" r="16" fill="#2563eb"/><circle cx="1046" cy="780" r="7" fill="#fff"/>
 <text x="1104" y="778" font-size="21" fill="#1f2937" font-weight="700" text-anchor="start">Order lookup</text>
 <text x="1104" y="805" font-size="18" fill="#5b6575" font-weight="400" text-anchor="start">Tool (MCP)</text>
-<path d="M430 686V562" fill="none" stroke="#b45309" stroke-width="4" stroke-linejoin="round" marker-end="url(#ab45309)"/>
-<circle cx="430" cy="622" r="17" fill="#b45309"/>
-<text x="430" y="629" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">1</text>
-<text x="456" y="629" font-size="18" fill="#b45309" font-weight="700" text-anchor="start">ask billing</text>
-<path d="M730 560V684" fill="none" stroke="#15803d" stroke-width="4" stroke-linejoin="round" marker-end="url(#a15803d)"/>
-<circle cx="730" cy="622" r="17" fill="#15803d"/>
-<text x="730" y="629" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">2</text>
-<path d="M870 686V562" fill="none" stroke="#15803d" stroke-width="4" stroke-linejoin="round" marker-end="url(#a15803d)"/>
-<circle cx="870" cy="622" r="17" fill="#15803d"/>
-<text x="870" y="629" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">3</text>
-<text x="896" y="629" font-size="18" fill="#15803d" font-weight="700" text-anchor="start">find order</text>
-<path d="M1170 560V684" fill="none" stroke="#2563eb" stroke-width="4" stroke-linejoin="round" marker-end="url(#a2563eb)"/>
-<circle cx="1170" cy="622" r="17" fill="#2563eb"/>
+<path d="M330 686V562" fill="none" stroke="#b45309" stroke-width="4" stroke-linejoin="round" marker-end="url(#ab45309)"/>
+<circle cx="330" cy="622" r="17" fill="#b45309"/>
+<text x="330" y="629" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="356" y="629" font-size="18" fill="#b45309" font-weight="700" text-anchor="start">billing?</text>
+<path d="M800 560V684" fill="none" stroke="#b45309" stroke-width="4" stroke-linejoin="round" marker-end="url(#ab45309)"/>
+<circle cx="800" cy="622" r="17" fill="#b45309"/>
+<text x="800" y="629" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<path d="M490 686V562" fill="none" stroke="#b45309" stroke-width="4" stroke-linejoin="round" marker-end="url(#ab45309)"/>
+<circle cx="490" cy="622" r="17" fill="#b45309"/>
+<text x="490" y="629" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<text x="516" y="629" font-size="18" fill="#b45309" font-weight="700" text-anchor="start">order?</text>
+<path d="M1170 560V684" fill="none" stroke="#b45309" stroke-width="4" stroke-linejoin="round" marker-end="url(#ab45309)"/>
+<circle cx="1170" cy="622" r="17" fill="#b45309"/>
 <text x="1170" y="629" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">4</text>
-<path d="M800 844V888H1170V846" fill="none" stroke="#b91c1c" stroke-width="3" stroke-linejoin="round" marker-end="url(#ab91c1c)" stroke-dasharray="9 7"/>
-<circle cx="985" cy="888" r="17" fill="#b91c1c"/><path d="M978 881L992 895M992 881L978 895" stroke="#fff" stroke-width="4"/>
-<text x="788" y="916" font-size="18" fill="#b91c1c" font-weight="700" text-anchor="end">Direct calls are blocked by network policy</text>
+<path d="M430 844V888H800V846" fill="none" stroke="#b91c1c" stroke-width="3" stroke-linejoin="round" marker-end="url(#ab91c1c)" stroke-dasharray="9 7"/>
+<circle cx="615" cy="888" r="17" fill="#b91c1c"/><path d="M608 881L622 895M622 881L608 895" stroke="#fff" stroke-width="4"/>
+<text x="830" y="894" font-size="18" fill="#b91c1c" font-weight="700" text-anchor="start">Direct calls are blocked by network policy</text>
 <rect x="30" y="424" width="160" height="112" rx="14" fill="#fffbeb" stroke="#b45309" stroke-width="3"/>
 <text x="110" y="466.0" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">Clients outside</text>
 <text x="110" y="490.3" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">the cluster</text>

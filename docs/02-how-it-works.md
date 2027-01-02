@@ -30,27 +30,41 @@ The **App** is the basic unit:
 - Every call records the app that started it and the app that served it.
 - Costs, budgets, and reports roll up from App to BU to Organization.
 
-One app can be both a client and a provider. In the diagram, the Billing app's agent serves Customer Care and also calls a Retail tool.
+One app can be both a client and a provider. For example, the Billing app could publish its agent and also call another BU's tool.
 
 ## Worked example: "Why was I charged twice?"
 
 **Setting up, once**
 
-1. Finance publishes its *Billing agent*, and Retail publishes its *Order lookup* tool. The platform verifies both.
-2. Retail approves the Billing app to use Order lookup.
-3. The Customer Care team finds the Billing agent, reviews its test results and cost, and runs a few of its own questions against it.
-4. The team requests access, stating the purpose, the data involved, and a monthly budget. Finance approves.
+1. Finance publishes its *Billing agent*, and Retail publishes its *Order lookup* tool. Each one lists the conditions for calling it, and the platform verifies both.
+2. The Customer Care team finds them in the registry, and reviews their test results, cost, and conditions.
+3. Its Support assistant meets the conditions of both, so the team can start building. It sets a monthly budget for each one.
 
 **Answering a customer**
 
 1. A customer asks the *Support assistant* about a duplicate charge.
-2. The assistant calls the Billing agent through the gateway. The gateway confirms the app's identity, approval, and budget.
-3. The Billing agent finds two charges and needs the order details, so it calls Order lookup, also through the gateway.
-4. Order lookup checks that this request may see this customer's order, then returns it.
-5. The Billing agent explains that one charge is a temporary hold that will be released.
-6. The assistant replies to the customer. The $0.12 cost is recorded against the Support assistant.
+2. The assistant calls the **Billing agent**, which reports two charges, one of them a temporary hold that will be released.
+3. The assistant calls **Order lookup**, which reports that the customer placed only one order.
+4. The assistant combines the two answers: "You placed one order. The second charge is a temporary hold and will be released."
+5. Both calls are recorded against the Support assistant: $0.10 for billing and $0.02 for the order, $0.12 in total.
+
+Both calls go through the gateway, and each provider shows only this customer's data. The Billing agent and Order lookup never talk to each other, and don't need to know that the other exists.
 
 [Cost and chargeback](04-cost-and-chargeback.md) follows that $0.12 step by step.
+
+## Who combines the answers?
+
+**The client does.** It knows its customer, the question, and how to present the answer. Each agent covers its own domain and nothing more.
+
+| | Client combines the answers (default) | An agent calls other agents (exception) |
+|---|---|---|
+| **Links between BUs** | None between providers | One provider depends on another |
+| **Data** | Each provider sees only its own | Another BU's data passes through an agent |
+| **Cost** | Client pays each provider directly | Costs are nested |
+| **Failures** | The client sees which call failed | Hidden inside another agent |
+| **Good for** | Most cases | The same combination needed by many clients |
+
+If several clients keep building the same combination, one team can publish it as an agent of its own, such as a *Dispute agent*. It then follows the same rules as any other caller.
 
 ## Long-running work
 

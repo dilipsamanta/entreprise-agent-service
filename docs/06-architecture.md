@@ -13,7 +13,7 @@ This page is for engineers. It describes a starting design, not a final one.
 | **Publishing pipeline** | Validates the manifest, scans the package, signs it, and deploys it through GitOps |
 | **Evaluation service** | Runs test sets in isolation and stores results for each version |
 | **Registry** | Source of truth for items, versions, owners, scores, and cost |
-| **Access and policy** | Stores approvals and budgets, and supplies rules to the gateway |
+| **Access and policy** | Stores access conditions and budgets, and supplies rules to the gateway |
 | **Agent gateway** | Entry point for calls: identity, authorization, limits, routing, and metering |
 | **Model gateway** | Holds model keys, routes requests, and records token cost |
 | **Tool gateway** | Lets each agent reach only its approved tools |
@@ -27,7 +27,7 @@ The three gateways are separate *jobs*. One product may handle more than one of 
 
 An agent or tool can use any language or framework if it:
 
-1. ships as a container image with a manifest
+1. ships as a container image with a manifest, including its access conditions
 2. uses a standard protocol: **A2A** for agents, **MCP** for tools
 3. reaches models and other items only through the gateways
 4. passes the request's identity and tracking context to every further call
@@ -52,11 +52,13 @@ Every call produces one record. The cost ledger builds receipts and monthly tota
 | Field | Example |
 |---|---|
 | `trace_id` | shared by every call in the request |
-| `call_id`, `parent_call_id` | links each call to the one that caused it |
-| `origin_bu_id`, `origin_app_id` | `BU-010`, `APP-1007` (Support assistant, which pays) |
-| `caller_bu_id`, `caller_app_id` | `BU-020`, `APP-1042` (Billing app) |
+| `call_id`, `parent_call_id` | links a call to the one that caused it, if an agent calls another |
+| `caller_bu_id`, `caller_app_id` | `BU-010`, `APP-1007` (Support assistant) |
+| `origin_bu_id`, `origin_app_id` | The app that pays. Same as the caller, unless one agent calls another. |
 | `provider_bu_id`, `provider_app_id` | `BU-030`, `APP-1088` (Orders app) |
 | `item`, `version` | `order-lookup`, `2.1.0` |
+| `user_id`, `customer_id` | `customer:84121` for both here. They differ when an employee helps a customer. |
+| `permissions`, `approval_id` | `orders.read`, and no approval needed |
 | `model_cost`, `compute_cost`, `other_cost` | `0.00`, `0.02`, `0.00` |
 | `status` | `success` |
 

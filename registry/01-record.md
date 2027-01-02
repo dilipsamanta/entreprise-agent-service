@@ -21,7 +21,7 @@ A version is fixed once registered, and is tied to the exact container image by 
 |---|---|---|
 | **Declared** | The owner says so | Purpose, inputs and outputs, login needs, data used |
 | **Measured** | The platform observed it | Evaluation results, cost, speed, errors |
-| **Controlled** | The platform decided it | Stage, visibility, approved clients |
+| **Controlled** | The platform decided it | Stage, visibility, trust level |
 
 The registry shows the source beside each fact. It also compares declared facts with reality. If an agent declares one tool but calls two, the record is flagged.
 
@@ -33,7 +33,8 @@ The registry shows the source beside each fact. It also compares declared facts 
 | **Purpose** | What is it for, and *not* for? | Declared |
 | **Ownership** | Which BU and app own it (`buId`, `appId`), and who supports it? | App and support declared. BU looked up in the company directory |
 | **Interface** | Which protocol, inputs, and outputs? | Declared, checked by the platform |
-| **Authentication** | How do I log in, and with which permissions? | Declared, enforced by the gateway |
+| **Authentication** | How do I prove who I am? | Declared, enforced by the gateway |
+| **Authorization** | What do I need in order to call it? | Declared, enforced by the gateway |
 | **Models** | Which models does it use, for what, and where do they run? | Declared, compared with real model calls |
 | **Internal architecture** | How is it built, and what can it do by itself? | Declared, reviewed before production |
 | **Dependencies** | Which tools, agents, and data sources does it use? | Declared, compared with real calls |
@@ -73,7 +74,13 @@ version:
   authentication:
     caller: workload-identity       # which app or agent is calling
     endUser: required               # who it is acting for
-    permissions: [billing.read]
+
+  authorization:                    # anyone who meets all of this can call it
+    callerStage: production
+    callerBUs: any
+    permissions: [billing.read]     # the end user must have these
+    ownerApproval: not-needed
+    callsPerMinute: 60              # for each calling app
 
   models:
     - name: example-large
@@ -100,7 +107,7 @@ version:
     diagram: docs/architecture.svg
 
   dependencies:
-    tools: [retail/order-lookup@2.1.0]
+    tools: []
     agents: []
     dataSources: [billing-records (read-only)]
 
@@ -113,10 +120,10 @@ version:
     criteria:
       - { name: Correct answer, target: ">= 90%", result: "94%", passed: true }
       - { name: Wrong customer data shown, target: "0", result: "0", passed: true }
-      - { name: High-end cost, target: "<= $0.30", result: "$0.30", passed: true }
+      - { name: High-end cost, target: "<= $0.30", result: "$0.25", passed: true }
 
   measured:
-    costPerCall: { typical: 0.12, highEnd: 0.30, currency: USD, includesDownstream: true }
+    costPerCall: { typical: 0.10, highEnd: 0.25, currency: USD }
     typicalSeconds: 4
 ```
 
@@ -158,7 +165,7 @@ This also makes the registry useful when a model is retired or has a problem. On
 
 Two agents can have the same description but very different risks. One may only read data, while the other can issue refunds without asking anyone. A short summary of how the agent is built makes this visible.
 
-![The Billing agent works in four steps, each showing its model, and uses billing records and the Order lookup tool](images/inside-an-agent.svg)
+![The Billing agent works in four steps, each showing its model, and uses only its own billing records](images/inside-an-agent.svg)
 
 | Field | Question it answers |
 |---|---|
@@ -197,7 +204,27 @@ A record answers two separate login questions:
 | Public holiday lookup | Required | Not needed | Same answer for everyone |
 | Nightly invoice checker | Required | None exists | Runs on a schedule with its own narrow permissions and a named human owner |
 
-Keys, passwords, and tokens never go into the registry.
+Keys, passwords, and tokens never go into the registry. The [Identity design](../identity/README.md) explains how both identities are proven on each call.
+
+## Authorization: publish the conditions
+
+The owner states once what a caller needs. **Anyone who meets every condition can call the agent**, without asking first.
+
+| Condition | Meaning |
+|---|---|
+| `callerStage` | The calling app or agent must be at this stage |
+| `callerBUs` | Any BU, or a list of BU IDs |
+| `permissions` | What the end user must be allowed to do |
+| `ownerApproval` | `not-needed` for most items, `required` for the most sensitive |
+| `callsPerMinute` | The limit for each calling app |
+
+Client apps need a short registry entry too, with their `appId` and stage, so the platform can check them.
+
+A client team can compare the conditions with its own app before writing any code. The registry can also do it for them, and list every item their app is able to call.
+
+Conditions decide who may **call** the agent. They don't decide what data comes back: the agent still returns only what the end user is allowed to see.
+
+An agent that calls other agents must have conditions at least as strict as theirs. Otherwise a caller could use it to reach something it can't call directly.
 
 ## Evaluation: enough detail to judge
 

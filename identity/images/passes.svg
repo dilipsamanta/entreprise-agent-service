@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" width="1400" height="900" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif"><title>A separate pass for every agent the client calls</title><desc>The customer logs in to the Support assistant, which calls the Billing agent and Order lookup directly, each with its own pass.</desc><defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f2937"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="a15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker><marker id="ab45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b45309"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c3aed"/></marker><marker id="ab91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker><marker id="a5b6575" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6575"/></marker></defs>
+<rect x="0" y="0" width="1400" height="900" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="700" y="46" font-size="32" fill="#1f2937" font-weight="700" text-anchor="middle">The client calls each agent, with a separate pass for each</text>
+<text x="700" y="80" font-size="19" fill="#5b6575" font-weight="400" text-anchor="middle">A pass is a short-lived token. It says who is asking, who is carrying it, and the one place it works.</text>
+<rect x="30" y="290" width="230" height="120" rx="14" fill="#f8fafc" stroke="#5b6575" stroke-width="3"/>
+<circle cx="64" cy="340" r="10" fill="#5b6575"/><path d="M46 374a18 20 0 0 1 36 0z" fill="#5b6575"/>
+<text x="110" y="346" font-size="19" fill="#1f2937" font-weight="700" text-anchor="start">Customer</text>
+<text x="110" y="373" font-size="17" fill="#5b6575" font-weight="400" text-anchor="start">ID 84121</text>
+<rect x="350" y="290" width="260" height="120" rx="14" fill="#fffbeb" stroke="#b45309" stroke-width="3"/>
+<rect x="362" y="326" width="60" height="40" rx="4" fill="#b45309"/><rect x="367" y="331" width="50" height="30" fill="#fff"/><rect x="372" y="337" width="26" height="4" fill="#b45309"/><rect x="372" y="345" width="38" height="4" fill="#b45309" opacity=".5"/><rect x="387" y="366" width="10" height="8" fill="#b45309"/><rect x="377" y="373" width="30" height="4" fill="#b45309"/>
+<text x="430" y="346" font-size="19" fill="#1f2937" font-weight="700" text-anchor="start">Support assistant</text>
+<text x="430" y="373" font-size="17" fill="#5b6575" font-weight="400" text-anchor="start">collects the answers</text>
+<path d="M264 350H344" fill="none" stroke="#5b6575" stroke-width="4" stroke-linejoin="round" marker-end="url(#a5b6575)"/>
+<text x="303" y="336" font-size="17" fill="#5b6575" font-weight="700" text-anchor="middle">logs in</text>
+<rect x="720" y="112" width="330" height="226" rx="14" fill="#fff" stroke="#15803d" stroke-width="3"/>
+<path d="M720 156V126a14 14 0 0 1 14-14H1036a14 14 0 0 1 14 14V156z" fill="#15803d"/>
+<text x="885" y="141" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">PASS 1</text>
+<text x="738" y="186" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">Works only at</text>
+<text x="862" y="186" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">Billing agent</text>
+<text x="738" y="220" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">Asking</text>
+<text x="862" y="220" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">Customer 84121</text>
+<text x="738" y="254" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">Carried by</text>
+<text x="862" y="254" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">Support assistant</text>
+<text x="738" y="288" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">Allows</text>
+<text x="862" y="288" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">Read bills</text>
+<text x="738" y="322" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">Expires in</text>
+<text x="862" y="322" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">5 minutes</text>
+<rect x="720" y="366" width="330" height="226" rx="14" fill="#fff" stroke="#2563eb" stroke-width="3"/>
+<path d="M720 410V380a14 14 0 0 1 14-14H1036a14 14 0 0 1 14 14V410z" fill="#2563eb"/>
+<text x="885" y="395" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">PASS 2</text>
+<text x="738" y="440" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">Works only at</text>
+<text x="862" y="440" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">Order lookup</text>
+<text x="738" y="474" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">Asking</text>
+<text x="862" y="474" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">Customer 84121</text>
+<text x="738" y="508" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">Carried by</text>
+<text x="862" y="508" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">Support assistant</text>
+<text x="738" y="542" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">Allows</text>
+<text x="862" y="542" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">Read orders</text>
+<text x="738" y="576" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">Expires in</text>
+<text x="862" y="576" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">5 minutes</text>
+<rect x="1130" y="165" width="240" height="120" rx="14" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+<g fill="#15803d"><rect x="1146" y="213" width="44" height="32" rx="8"/><rect x="1166" y="205" width="4" height="9"/><circle cx="1168" cy="204" r="4"/></g><circle cx="1160" cy="227" r="5" fill="#fff"/><circle cx="1176" cy="227" r="5" fill="#fff"/><rect x="1159" y="236" width="18" height="3" fill="#fff"/>
+<text x="1210" y="221" font-size="19" fill="#1f2937" font-weight="700" text-anchor="start">Billing agent</text>
+<text x="1210" y="248" font-size="17" fill="#5b6575" font-weight="400" text-anchor="start">Finance</text>
+<rect x="1130" y="419" width="240" height="120" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+<rect x="1163" y="457" width="10" height="44" rx="2" fill="#2563eb" transform="rotate(0 1168 479)"/>
+<rect x="1163" y="457" width="10" height="44" rx="2" fill="#2563eb" transform="rotate(45 1168 479)"/>
+<rect x="1163" y="457" width="10" height="44" rx="2" fill="#2563eb" transform="rotate(90 1168 479)"/>
+<rect x="1163" y="457" width="10" height="44" rx="2" fill="#2563eb" transform="rotate(135 1168 479)"/>
+<circle cx="1168" cy="479" r="16" fill="#2563eb"/><circle cx="1168" cy="479" r="7" fill="#fff"/>
+<text x="1210" y="475" font-size="19" fill="#1f2937" font-weight="700" text-anchor="start">Order lookup</text>
+<text x="1210" y="502" font-size="17" fill="#5b6575" font-weight="400" text-anchor="start">Retail</text>
+<path d="M614 330H664V225H714" fill="none" stroke="#15803d" stroke-width="4" stroke-linejoin="round" marker-end="url(#a15803d)"/>
+<path d="M614 370H664V479H714" fill="none" stroke="#2563eb" stroke-width="4" stroke-linejoin="round" marker-end="url(#a2563eb)"/>
+<path d="M1054 225H1124" fill="none" stroke="#15803d" stroke-width="4" stroke-linejoin="round" marker-end="url(#a15803d)"/>
+<path d="M1054 479H1124" fill="none" stroke="#2563eb" stroke-width="4" stroke-linejoin="round" marker-end="url(#a2563eb)"/>
+<rect x="110" y="490" width="500" height="104" rx="14" fill="#f5f3ff" stroke="#7c3aed" stroke-width="3"/>
+<text x="360" y="526" font-size="21" fill="#7c3aed" font-weight="700" text-anchor="middle">Token service</text>
+<text x="360" y="554.0" font-size="17" fill="#1f2937" font-weight="400" text-anchor="middle">Gives the assistant a pass only if it</text>
+<text x="360" y="576.95" font-size="17" fill="#1f2937" font-weight="400" text-anchor="middle">meets the agent’s published conditions</text>
+<path d="M480 486V416" fill="none" stroke="#7c3aed" stroke-width="4" stroke-linejoin="round" marker-end="url(#a7c3aed)"/>
+<text x="700" y="650" font-size="22" fill="#1f2937" font-weight="700" text-anchor="middle">What is checked on every call</text>
+<rect x="30" y="674" width="320" height="130" rx="14" fill="#f8fafc" stroke="#1f2937" stroke-width="2"/>
+<circle cx="62" cy="712" r="14" fill="#15803d"/><path d="M57 712l4 4l7 -8" fill="none" stroke="#fff" stroke-width="2.6"/>
+<text x="88" y="719" font-size="20" fill="#1f2937" font-weight="700" text-anchor="start">Right place</text>
+<text x="88" y="750.0" font-size="18" fill="#5b6575" font-weight="400" text-anchor="start">The pass is for this agent,</text>
+<text x="88" y="774.3" font-size="18" fill="#5b6575" font-weight="400" text-anchor="start">and not another one</text>
+<rect x="370" y="674" width="320" height="130" rx="14" fill="#f8fafc" stroke="#1f2937" stroke-width="2"/>
+<circle cx="402" cy="712" r="14" fill="#15803d"/><path d="M397 712l4 4l7 -8" fill="none" stroke="#fff" stroke-width="2.6"/>
+<text x="428" y="719" font-size="20" fill="#1f2937" font-weight="700" text-anchor="start">Right carrier</text>
+<text x="428" y="750.0" font-size="18" fill="#5b6575" font-weight="400" text-anchor="start">It matches the caller’s</text>
+<text x="428" y="774.3" font-size="18" fill="#5b6575" font-weight="400" text-anchor="start">certificate</text>
+<rect x="710" y="674" width="320" height="130" rx="14" fill="#f8fafc" stroke="#1f2937" stroke-width="2"/>
+<circle cx="742" cy="712" r="14" fill="#15803d"/><path d="M737 712l4 4l7 -8" fill="none" stroke="#fff" stroke-width="2.6"/>
+<text x="768" y="719" font-size="20" fill="#1f2937" font-weight="700" text-anchor="start">Conditions met</text>
+<text x="768" y="750.0" font-size="18" fill="#5b6575" font-weight="400" text-anchor="start">Registered, in production,</text>
+<text x="768" y="774.3" font-size="18" fill="#5b6575" font-weight="400" text-anchor="start">has the permission</text>
+<rect x="1050" y="674" width="320" height="130" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+<circle cx="1082" cy="712" r="14" fill="#2563eb"/><path d="M1077 712l4 4l7 -8" fill="none" stroke="#fff" stroke-width="2.6"/>
+<text x="1108" y="719" font-size="20" fill="#1f2937" font-weight="700" text-anchor="start">Right customer</text>
+<text x="1108" y="750.0" font-size="18" fill="#5b6575" font-weight="400" text-anchor="start">The record belongs to</text>
+<text x="1108" y="774.3" font-size="18" fill="#5b6575" font-weight="400" text-anchor="start">customer 84121</text>
+<text x="700" y="856" font-size="19" fill="#1f2937" font-weight="600" text-anchor="middle">agentgateway makes the first three checks. Only the agent that owns the data can make the last one.</text>
+</svg>

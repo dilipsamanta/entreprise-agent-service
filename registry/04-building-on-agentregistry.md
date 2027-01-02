@@ -21,7 +21,7 @@
 | Login requirements | Not found | Handled at the gateway |
 | Evaluation results | Not found | |
 | Production stage | Not found | |
-| Visibility and approvals | Not found | The README mentions approval, but the parts of the API we read have no fields for it |
+| Visibility and access conditions | Not found | The README mentions approval, but the parts of the API we read have no fields for it |
 | Cost | Not found | |
 
 "Not found" means that it wasn't in the pages we read. It may exist elsewhere, including in the commercial version from Solo.io.
@@ -36,7 +36,7 @@ Labels are also a weak place for the production flag. Anyone who can edit the re
 
 | Option | Advantage | Drawback |
 |---|---|---|
-| **A. Use labels only** | Quick to try | No real evaluation, approval, or trusted production flag |
+| **A. Use labels only** | Quick to try | No real evaluation, access conditions, or trusted production flag |
 | **B. Change agentregistry's code** | One system | We must maintain our own copy as the project changes |
 | **C. Add a governance layer on top** | Keeps the project unchanged, and our rules stay ours | Two sets of data to keep in step |
 | **D. Build our own registry** | Exact fit | More to build and maintain |

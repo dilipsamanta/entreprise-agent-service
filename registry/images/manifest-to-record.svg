@@ -12,8 +12,8 @@
 <text x="196" y="296" font-size="17" fill="#1f2937" font-weight="600" text-anchor="start">APP-1042</text>
 <text x="60" y="346" font-size="16" fill="#5b6575" font-weight="600" text-anchor="start">Purpose</text>
 <text x="196" y="346" font-size="17" fill="#1f2937" font-weight="600" text-anchor="start">Explains charges</text>
-<text x="60" y="396" font-size="16" fill="#5b6575" font-weight="600" text-anchor="start">Login</text>
-<text x="196" y="396" font-size="17" fill="#1f2937" font-weight="600" text-anchor="start">User, billing.read</text>
+<text x="60" y="396" font-size="16" fill="#5b6575" font-weight="600" text-anchor="start">Who may call</text>
+<text x="196" y="396" font-size="17" fill="#1f2937" font-weight="600" text-anchor="start">Production apps</text>
 <text x="60" y="446" font-size="16" fill="#5b6575" font-weight="600" text-anchor="start">Models</text>
 <text x="196" y="446" font-size="17" fill="#1f2937" font-weight="600" text-anchor="start">Example Large, Small</text>
 <text x="60" y="496" font-size="16" fill="#5b6575" font-weight="600" text-anchor="start">Can change data</text>
@@ -57,7 +57,7 @@
 <text x="1150" y="392" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">94% correct</text>
 <circle cx="1022" cy="426" r="7" fill="#2563eb"/>
 <text x="1040" y="432" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">Cost</text>
-<text x="1150" y="432" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">About $0.12 per call</text>
+<text x="1150" y="432" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">About $0.10 per call</text>
 <circle cx="1022" cy="466" r="7" fill="#2563eb"/>
 <text x="1040" y="472" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">Speed</text>
 <text x="1150" y="472" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">About 4 seconds</text>
@@ -74,7 +74,7 @@
 <text x="1210" y="629" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">4</text>
 <rect x="980" y="654" width="380" height="76" rx="14" fill="#f8fafc" stroke="#1f2937" stroke-width="3"/>
 <text x="1170" y="686" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Route on agentgateway</text>
-<text x="1170" y="712" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">approved apps can now call it</text>
+<text x="1170" y="712" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">open to callers who meet the conditions</text>
 <path d="M670 588V680H210V596" fill="none" stroke="#b91c1c" stroke-width="3" stroke-linejoin="round" marker-end="url(#ab91c1c)"/>
 <text x="440" y="712" font-size="18" fill="#b91c1c" font-weight="600" text-anchor="middle">If a check fails, the team gets a report</text>
 </svg>

@@ -15,7 +15,7 @@ An agent is described in two places, and they are easy to confuse:
 2. **The team publishes a version.** Its build pipeline builds the container image and sends it to the platform with the manifest.
 3. **The platform checks both.** If something fails, the team gets a report explaining what to fix.
 4. **The registry creates the record** and adds what it looked up, measured, or decided.
-5. **The agent is deployed,** and the controller creates its agentgateway route. Approved apps can now call it.
+5. **The agent is deployed,** and the controller creates its agentgateway route. Anyone who meets its conditions can now call it.
 
 An experiment goes through only the basic checks in step 3. The tests become mandatory before production.
 
@@ -32,6 +32,8 @@ purpose: Explains charges, invoices, and payment status
 
 authentication:
   endUser: required
+
+authorization:
   permissions: [billing.read]
 
 data:
@@ -66,7 +68,13 @@ interface:
 
 authentication:
   endUser: required
+
+authorization:
+  callerStage: production
+  callerBUs: any
   permissions: [billing.read]
+  ownerApproval: not-needed
+  callsPerMinute: 60
 
 data:
   classification: confidential
@@ -87,7 +95,7 @@ architecture:
   diagram: docs/architecture.svg
 
 dependencies:
-  tools: [retail/order-lookup@2.1.0]
+  tools: []
   agents: []
   dataSources: [billing-records (read-only)]
 
@@ -111,11 +119,12 @@ operations:
 | `support` | When someone is available to help |
 | `purpose`, `notFor` | What to use it for, and what not to |
 | `interface` | How to call it, what to send, and what comes back |
-| `authentication` | Whether it needs to know the end user, and which permissions that person needs |
+| `authentication` | Whether it needs to know who the end user is |
+| `authorization` | What a caller needs. Anyone who meets every condition can call it |
 | `data` | How sensitive the information is |
 | `models` | Which AI models it uses, and for what |
 | `architecture` | How it is built, and whether it can change anything |
-| `dependencies` | The tools, agents, and data it relies on |
+| `dependencies` | The data it relies on, and any tools or agents it calls. Most agents call none |
 | `evaluation` | How to test it, and what counts as a pass |
 | `operations` | Which version to return to if this one goes wrong |
 
@@ -166,6 +175,7 @@ Teams that prefer a form could use one that creates this file for them.
 | Code, prompt, model, or tool | Updates the manifest and publishes a new version |
 | Tests or pass marks | Publishes a new version, so results always match their tests |
 | Move to production, or wider visibility | Sends a request to the registry, with no new version |
+| Access conditions | Updates the manifest, with no new version. Stricter conditions need notice to clients |
 | Purpose wording or support hours | Updates the manifest. The item's details change, with no new version |
 
 ## Tools and skills

@@ -13,6 +13,7 @@ This page is an overview. The [Registry design](../registry/README.md) goes deep
 | **Purpose** | What it does, example requests, and what it does *not* do |
 | **Owner** | BU, app, contact, and support level |
 | **Interface** | Inputs, outputs, and errors |
+| **Access conditions** | How callers prove who they are, and what they need in order to call it |
 | **Quality** | Evaluation criteria, results, trust level, and test date |
 | **Cost** | Typical and high-end cost per call, including calls it makes to others |
 | **Performance** | Response time and availability |
@@ -42,13 +43,15 @@ interface:
   protocol: a2a
 authentication:
   endUser: required
+authorization:              # anyone who meets this can call it
+  callerStage: production
   permissions: [billing.read]
 models:
   - { name: example-large, version: "2026-09" }
 architecture:
   canChangeData: false
 dependencies:
-  tools: [retail/order-lookup@2.1.0]
+  dataSources: [billing-records (read-only)]
 evaluation:
   testSet: tests/billing-questions.jsonl
   criteria:

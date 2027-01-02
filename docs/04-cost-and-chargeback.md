@@ -16,9 +16,11 @@ BUs are already charged for shared services. The marketplace doesn't need its ow
 
 ![A $0.12 request broken down into a receipt and a settlement between three BUs](images/cost.svg)
 
-**The app that starts the request pays for all of it.** The Support assistant called only the Billing agent, but that agent also used a Retail tool. The client's receipt includes both, with a breakdown.
+**The app that makes the call pays for it.** The Support assistant called two items, so its receipt has both, with a breakdown.
 
-This works because the gateway attaches the starting app's identity and a tracking ID to the request, and they travel with every further call. The gateways record usage, so no agent reports its own cost.
+The gateway identifies the caller and records the usage of each call, so no agent reports its own cost. A shared tracking ID links calls that belong to the same customer request.
+
+If a client calls an agent that itself calls others, the same rule applies all the way down: **the app that started the request pays**, and the receipt shows each part. The price listed for such an agent includes the calls it makes.
 
 ## Avoiding double charging
 
@@ -44,7 +46,7 @@ If model usage is billed to one central account instead, that part can be charge
 | Model usage | Measured per call | Client |
 | Compute while serving a call | Estimated share based on usage | Client |
 | Paid external services | Measured per call where possible | Client |
-| Calls to other items | Added from each item's own record | Client |
+| Calls an agent makes to others | Added from each item's own record | Client |
 | Idle capacity | Total cost minus the share used by calls | Provider |
 | Shared platform (registry, gateway, test runs) | Total platform cost | Central funding at first |
 | Skills | Part of the client's own model usage | Client, already in its own costs |
@@ -64,10 +66,10 @@ Leaving idle cost with the provider encourages teams to scale down when nobody i
 
 ## Budgets
 
-- Each approved client has a monthly budget for each item, with alerts before the limit.
+- Each client app sets a monthly budget for each item it uses, with alerts before the limit.
 - A BU can set an overall ceiling across its apps.
 - When a budget runs out, new calls stop unless the BU has chosen to receive warnings only.
-- Limits apply across the whole chain, so one request can't trigger unlimited further calls.
+- If an agent calls others, the limit covers all of those calls too.
 
 A running call can slightly exceed its limit, because some costs are only known once a step finishes.
 

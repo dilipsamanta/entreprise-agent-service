@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 600" width="1400" height="600" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif"><title>When a task waits for two days</title><desc>The platform keeps a limited permission for the task instead of the customer's token, checks again after approval, then issues a fresh pass.</desc><defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f2937"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="a15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker><marker id="ab45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b45309"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c3aed"/></marker><marker id="ab91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker><marker id="a5b6575" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6575"/></marker></defs>
+<rect x="0" y="0" width="1400" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="700" y="46" font-size="30" fill="#1f2937" font-weight="700" text-anchor="middle">When a task waits two days for approval</text>
+<text x="700" y="80" font-size="19" fill="#5b6575" font-weight="400" text-anchor="middle">Example: a customer asks for a $40 refund, which a manager must approve</text>
+<path d="M150 150H1250" stroke="#cbd5e1" stroke-width="6"/>
+<circle cx="156" cy="150" r="17" fill="#b45309"/>
+<text x="156" y="157" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="156" y="120" font-size="17" fill="#5b6575" font-weight="600" text-anchor="middle">Monday 10:00</text>
+<rect x="30" y="190" width="252" height="150" rx="14" fill="#fffbeb" stroke="#b45309" stroke-width="3"/>
+<text x="156" y="232" font-size="21" fill="#1f2937" font-weight="700" text-anchor="middle">Customer asks</text>
+<text x="156" y="268.0" font-size="18" fill="#5b6575" font-weight="400" text-anchor="middle">Pass is valid for</text>
+<text x="156" y="292.3" font-size="18" fill="#5b6575" font-weight="400" text-anchor="middle">5 minutes</text>
+<circle cx="428" cy="150" r="17" fill="#7c3aed"/>
+<text x="428" y="157" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<text x="428" y="120" font-size="17" fill="#5b6575" font-weight="600" text-anchor="middle">Monday 10:01</text>
+<rect x="302" y="190" width="252" height="150" rx="14" fill="#f5f3ff" stroke="#7c3aed" stroke-width="3"/>
+<text x="428" y="232" font-size="21" fill="#1f2937" font-weight="700" text-anchor="middle">Task is saved</text>
+<text x="428" y="268.0" font-size="18" fill="#5b6575" font-weight="400" text-anchor="middle">Who, what, up to $40,</text>
+<text x="428" y="292.3" font-size="18" fill="#5b6575" font-weight="400" text-anchor="middle">ends in 7 days</text>
+<circle cx="700" cy="150" r="17" fill="#2563eb"/>
+<text x="700" y="157" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<text x="700" y="120" font-size="17" fill="#5b6575" font-weight="600" text-anchor="middle">Wednesday 15:00</text>
+<rect x="574" y="190" width="252" height="150" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+<text x="700" y="232" font-size="21" fill="#1f2937" font-weight="700" text-anchor="middle">Manager approves</text>
+<text x="700" y="268.0" font-size="18" fill="#5b6575" font-weight="400" text-anchor="middle">This refund only,</text>
+<text x="700" y="292.3" font-size="18" fill="#5b6575" font-weight="400" text-anchor="middle">under their own name</text>
+<circle cx="972" cy="150" r="17" fill="#7c3aed"/>
+<text x="972" y="157" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+<text x="972" y="120" font-size="17" fill="#5b6575" font-weight="600" text-anchor="middle">Wednesday 15:00</text>
+<rect x="846" y="190" width="252" height="150" rx="14" fill="#f5f3ff" stroke="#7c3aed" stroke-width="3"/>
+<text x="972" y="232" font-size="21" fill="#1f2937" font-weight="700" text-anchor="middle">Platform checks again</text>
+<text x="972" y="268.0" font-size="18" fill="#5b6575" font-weight="400" text-anchor="middle">Still allowed?</text>
+<text x="972" y="292.3" font-size="18" fill="#5b6575" font-weight="400" text-anchor="middle">Within the limit?</text>
+<circle cx="1244" cy="150" r="17" fill="#15803d"/>
+<text x="1244" y="157" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">5</text>
+<text x="1244" y="120" font-size="17" fill="#5b6575" font-weight="600" text-anchor="middle">Wednesday 15:00</text>
+<rect x="1118" y="190" width="252" height="150" rx="14" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+<text x="1244" y="232" font-size="21" fill="#1f2937" font-weight="700" text-anchor="middle">Refund is made</text>
+<text x="1244" y="268.0" font-size="18" fill="#5b6575" font-weight="400" text-anchor="middle">With a new</text>
+<text x="1244" y="292.3" font-size="18" fill="#5b6575" font-weight="400" text-anchor="middle">5-minute pass</text>
+<rect x="40" y="384" width="640" height="170" rx="14" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+<text x="64" y="424" font-size="21" fill="#15803d" font-weight="700" text-anchor="start">What the platform keeps while waiting</text>
+<text x="64" y="460.0" font-size="19" fill="#1f2937" font-weight="400" text-anchor="start">A limited permission: this customer, this task,</text>
+<text x="64" y="485.65" font-size="19" fill="#1f2937" font-weight="400" text-anchor="start">this amount, and an end date. It is deleted when</text>
+<text x="64" y="511.3" font-size="19" fill="#1f2937" font-weight="400" text-anchor="start">the task finishes, or if the customer cancels.</text>
+<rect x="720" y="384" width="640" height="170" rx="14" fill="#fef2f2" stroke="#b91c1c" stroke-width="3"/>
+<text x="744" y="424" font-size="21" fill="#b91c1c" font-weight="700" text-anchor="start">What it never keeps</text>
+<text x="744" y="460.0" font-size="19" fill="#1f2937" font-weight="400" text-anchor="start">The customer’s login or token. A stored token</text>
+<text x="744" y="485.65" font-size="19" fill="#1f2937" font-weight="400" text-anchor="start">could be stolen, and could be used for more</text>
+<text x="744" y="511.3" font-size="19" fill="#1f2937" font-weight="400" text-anchor="start">than this one refund.</text>
+</svg>

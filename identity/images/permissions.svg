@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 560" width="1400" height="560" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif"><title>Each pass allows only what one agent needs</title><desc>The customer can do four things. The pass for the Billing agent allows one and the pass for Order lookup allows another.</desc><defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f2937"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="a15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker><marker id="ab45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b45309"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c3aed"/></marker><marker id="ab91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker><marker id="a5b6575" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6575"/></marker></defs>
+<rect x="0" y="0" width="1400" height="560" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="700" y="46" font-size="30" fill="#1f2937" font-weight="700" text-anchor="middle">Each pass allows only what that one agent needs</text>
+<rect x="40" y="90" width="400" height="340" rx="14" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+<text x="240" y="132" font-size="22" fill="#15803d" font-weight="700" text-anchor="middle">Pass for the Billing agent</text>
+<text x="240" y="160" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">only billing</text>
+<rect x="80" y="184" width="320" height="46" rx="8" fill="#fff" stroke="#15803d" stroke-width="2"/>
+<circle cx="108" cy="207" r="12" fill="#15803d"/><path d="M103 207l4 4l7 -8" fill="none" stroke="#fff" stroke-width="2.6"/>
+<text x="136" y="214" font-size="19" fill="#1f2937" font-weight="600" text-anchor="start">Read bills</text>
+<rect x="80" y="242" width="320" height="46" rx="8" fill="#eef1f5" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M101 258l14 14m0 -14l-14 14" stroke="#64748b" stroke-width="3"/>
+<text x="136" y="272" font-size="19" fill="#64748b" font-weight="400" text-anchor="start">Read orders</text>
+<rect x="80" y="300" width="320" height="46" rx="8" fill="#eef1f5" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M101 316l14 14m0 -14l-14 14" stroke="#64748b" stroke-width="3"/>
+<text x="136" y="330" font-size="19" fill="#64748b" font-weight="400" text-anchor="start">Make payments</text>
+<rect x="80" y="358" width="320" height="46" rx="8" fill="#eef1f5" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M101 374l14 14m0 -14l-14 14" stroke="#64748b" stroke-width="3"/>
+<text x="136" y="388" font-size="19" fill="#64748b" font-weight="400" text-anchor="start">Edit profile</text>
+<rect x="500" y="90" width="400" height="340" rx="14" fill="#f8fafc" stroke="#5b6575" stroke-width="3"/>
+<text x="700" y="132" font-size="22" fill="#1f2937" font-weight="700" text-anchor="middle">The customer</text>
+<text x="700" y="160" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">can do all of this</text>
+<rect x="540" y="184" width="320" height="46" rx="8" fill="#fff" stroke="#5b6575" stroke-width="2"/>
+<circle cx="568" cy="207" r="12" fill="#15803d"/><path d="M563 207l4 4l7 -8" fill="none" stroke="#fff" stroke-width="2.6"/>
+<text x="596" y="214" font-size="19" fill="#1f2937" font-weight="600" text-anchor="start">Read bills</text>
+<rect x="540" y="242" width="320" height="46" rx="8" fill="#fff" stroke="#5b6575" stroke-width="2"/>
+<circle cx="568" cy="265" r="12" fill="#15803d"/><path d="M563 265l4 4l7 -8" fill="none" stroke="#fff" stroke-width="2.6"/>
+<text x="596" y="272" font-size="19" fill="#1f2937" font-weight="600" text-anchor="start">Read orders</text>
+<rect x="540" y="300" width="320" height="46" rx="8" fill="#fff" stroke="#5b6575" stroke-width="2"/>
+<circle cx="568" cy="323" r="12" fill="#15803d"/><path d="M563 323l4 4l7 -8" fill="none" stroke="#fff" stroke-width="2.6"/>
+<text x="596" y="330" font-size="19" fill="#1f2937" font-weight="600" text-anchor="start">Make payments</text>
+<rect x="540" y="358" width="320" height="46" rx="8" fill="#fff" stroke="#5b6575" stroke-width="2"/>
+<circle cx="568" cy="381" r="12" fill="#15803d"/><path d="M563 381l4 4l7 -8" fill="none" stroke="#fff" stroke-width="2.6"/>
+<text x="596" y="388" font-size="19" fill="#1f2937" font-weight="600" text-anchor="start">Edit profile</text>
+<rect x="960" y="90" width="400" height="340" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+<text x="1160" y="132" font-size="22" fill="#2563eb" font-weight="700" text-anchor="middle">Pass for Order lookup</text>
+<text x="1160" y="160" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">only orders</text>
+<rect x="1000" y="184" width="320" height="46" rx="8" fill="#eef1f5" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M1021 200l14 14m0 -14l-14 14" stroke="#64748b" stroke-width="3"/>
+<text x="1056" y="214" font-size="19" fill="#64748b" font-weight="400" text-anchor="start">Read bills</text>
+<rect x="1000" y="242" width="320" height="46" rx="8" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="1028" cy="265" r="12" fill="#15803d"/><path d="M1023 265l4 4l7 -8" fill="none" stroke="#fff" stroke-width="2.6"/>
+<text x="1056" y="272" font-size="19" fill="#1f2937" font-weight="600" text-anchor="start">Read orders</text>
+<rect x="1000" y="300" width="320" height="46" rx="8" fill="#eef1f5" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M1021 316l14 14m0 -14l-14 14" stroke="#64748b" stroke-width="3"/>
+<text x="1056" y="330" font-size="19" fill="#64748b" font-weight="400" text-anchor="start">Make payments</text>
+<rect x="1000" y="358" width="320" height="46" rx="8" fill="#eef1f5" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M1021 374l14 14m0 -14l-14 14" stroke="#64748b" stroke-width="3"/>
+<text x="1056" y="388" font-size="19" fill="#64748b" font-weight="400" text-anchor="start">Edit profile</text>
+<path d="M496 260H445" fill="none" stroke="#1f2937" stroke-width="4" stroke-linejoin="round" marker-end="url(#a1f2937)"/>
+<path d="M904 260H955" fill="none" stroke="#1f2937" stroke-width="4" stroke-linejoin="round" marker-end="url(#a1f2937)"/>
+<rect x="40" y="462" width="1320" height="66" rx="12" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="700" y="502" font-size="20" fill="#1f2937" font-weight="600" text-anchor="middle">Even if a hidden instruction tricks the Billing agent, it can’t read orders, make a payment or edit the profile.</text>
+</svg>

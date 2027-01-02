@@ -10,8 +10,8 @@
 
 1. **Publish.** A team submits an agent, tool, or skill from its own domain, along with the tests that show it works.
 2. **Verify.** The platform runs those tests itself before listing the item.
-3. **Discover and request.** Another team searches the registry, compares quality and cost, and asks the owner for access.
-4. **Call.** The client app calls the agent or tool through one gateway, which checks identity, approval, and budget.
+3. **Discover.** Another team searches the registry, compares quality and cost, and checks the conditions for using each item.
+4. **Call.** The client app calls the agent or tool through one gateway, which checks identity, the owner's conditions, and budget. Anyone who meets the conditions can call it.
 5. **Route.** The gateway sends the call to the owning team's agent or tool.
 6. **Account.** Usage and cost are recorded for each app and BU, then sent to the chargeback process we already have.
 
@@ -51,3 +51,4 @@ The full list is in [Roadmap and open decisions](docs/07-roadmap-and-decisions.m
 | Folder | What it covers |
 |---|---|
 | [Registry](registry/README.md) | The single store for all agents: records, production stages, discovery, and Kubernetes design |
+| [Identity](identity/README.md) | How agents and tools know who is really asking, across several calls |

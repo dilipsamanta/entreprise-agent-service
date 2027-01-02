@@ -4,26 +4,36 @@
 
 BUs have different customers, so the biggest risk is one BU's agent exposing data to someone who shouldn't see it.
 
-## Three checks on every call
+## Two questions on every call
 
-| Check | Question | Example |
+| Question | Who decides | Example |
 |---|---|---|
-| **App** | Is this app approved to use this item? | The Support assistant is approved for the Billing agent |
-| **Person** | May the end user see this data? | This customer may see only their own invoices |
-| **Purpose** | Is the use within what was approved? | Approved for support, not marketing |
+| **May this caller use this item?** | The owner's published conditions, checked by the platform | The Support assistant is registered, in production, and acting for a logged-in customer |
+| **May this person see this data?** | The system that holds the data | This customer may see only their own invoices |
 
-App approval alone isn't enough. If the Billing agent can read every invoice, then a client app could ask about any customer. **The end user's identity must travel with the request, and the system holding the data must check it.** An agent must never be able to give someone access they don't already have.
+Meeting the conditions isn't enough by itself. If the Billing agent can read every invoice, then a client app could ask about any customer. **The end user's identity must travel with the request, and the system holding the data must check it.** An agent must never be able to give someone access they don't already have. The [Identity design](../identity/README.md) explains how this works.
 
-The gateway confirms who the app and the end user are. The system holding the data decides what that person may see. Purpose is mainly controlled through the approval, audit, and periodic review.
+## Access by published conditions
 
-## Requesting access
+Every agent and tool states how callers prove who they are, and what they need in order to call it. **Anyone who meets the conditions can call it**, with no request and no waiting.
 
-1. The client states the purpose, the data needed, the expected volume, and a budget.
-2. The owning team approves or declines. Sensitive data also needs approval from the data owner or security.
-3. Access is granted to one app for a limited period, then reviewed.
-4. The owner can withdraw access, and security can block an item immediately.
+| Condition | Example |
+|---|---|
+| **Caller** | A registered app or agent, in production |
+| **BU** | Any BU, or only certain ones |
+| **End user** | A logged-in customer is required |
+| **Permission** | The user has `billing.read` |
+| **Limits** | 60 calls a minute for each app |
+| **Owner approval** | Not needed for most items |
 
-Low-risk items, such as a public holiday lookup, could be approved automatically so that the process doesn't become a bottleneck.
+- **The platform checks the conditions on every call,** so a caller that stops meeting them, for example by leaving production, loses access within minutes.
+- **Conditions must be things the platform can check.** "Only for good reasons" isn't a condition. Rules about purpose, such as "not for marketing", are stated as terms of use and enforced through audit.
+- **Owners see who is calling,** can change their conditions, and can block a caller that misuses the item. Security can block anyone.
+- **Tightening conditions needs notice,** because it can break existing clients. Urgent security changes are the exception.
+
+**Owner approval is itself a condition.** An owner can require it for items that move money, change data, or expose very sensitive information. It should be rare, because each one adds a delay.
+
+The risk is an owner setting conditions that are too open. New items therefore start with strict defaults, and security reviews the conditions of any item that handles sensitive data.
 
 ## Risks and controls
 
@@ -31,7 +41,7 @@ Low-risk items, such as a public holiday lookup, could be approved automatically
 |---|---|
 | Hidden instructions in a document or message trick an agent | Limit what the agent *can* do through allowed tools and network rules, not through prompts alone |
 | An agent takes a harmful action | Require a person to approve payments, deletions, and external messages |
-| Data moves between BUs without permission | End-user checks, data labels, and approval by the data owner |
+| Data moves between BUs without permission | End-user checks, data labels, and a security review of access conditions |
 | Agents call each other in loops or run up cost | Limits on depth, time, and spend for the whole request |
 | A malicious or vulnerable package is published | Scanning, signing, and allowing only signed versions to run |
 | A skill contains harmful instructions or scripts | Review and scan skills like code, since they run with the *client's* permissions |
@@ -40,21 +50,23 @@ Low-risk items, such as a public holiday lookup, could be approved automatically
 
 ## Agents calling other agents
 
-Chained agents are powerful, but errors add up. If each of five steps succeeds 95% of the time, and failures are independent, the whole chain succeeds only about 77% of the time. The proposal is to:
+Normally, the client calls each agent and combines the answers. An agent *may* call another agent or tool if it meets that item's conditions, like any other caller. This should be the exception, because errors add up. If each of five steps succeeds 95% of the time, and failures are independent, all five succeed only about 77% of the time.
 
-- start with clients calling agents, and agents calling tools
-- allow agent-to-agent calls only for approved pairs
-- limit how many calls deep a request can go
+An agent that calls others must:
+
+- list them in the registry
+- **have conditions at least as strict as theirs,** so a caller can't use it to reach something it couldn't call directly
+- limit how many further calls a request can cause
 - keep a complete trace of each request
 
 ## Who is responsible for what
 
 | Role | Responsible for |
 |---|---|
-| **Provider team** | Quality, support, data use, and incidents for its items |
+| **Provider team** | Quality, access conditions, support, data use, and incidents for its items |
 | **Client team** | Whether the item suits its use, its own customers' experience, and its spend |
 | **Platform team** | Registry, gateways, test service, and metering |
-| **Security and risk** | Policies, high-risk approvals, and emergency blocks |
+| **Security and risk** | Policies, review of sensitive access conditions, and emergency blocks |
 | **Finance** | Chargeback rules and reconciliation |
 | **Marketplace council** | Standards and disputes, with a member from each participating BU |
 
