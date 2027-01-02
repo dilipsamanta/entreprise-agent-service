@@ -38,6 +38,7 @@ This keeps the registry accurate. The platform depends on it, so it can't quietl
 | [2. Stages and discovery](02-stages-and-discovery.md) | The production flag, visibility, and search |
 | [3. Kubernetes design](03-kubernetes-design.md) | Components, agentgateway, and how the rules are enforced |
 | [4. Building on agentregistry](04-building-on-agentregistry.md) | What the open-source project covers, and what we add |
+| [5. From manifest to record](05-manifest.md) | The file a team writes, and how it becomes a registry record |
 
 ## Decisions so far
 

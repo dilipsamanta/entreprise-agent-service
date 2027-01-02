@@ -2,6 +2,8 @@
 
 [Registry home](README.md) · Next: [Stages and discovery](02-stages-and-discovery.md)
 
+This page describes what the **registry stores**. Teams don't write all of it. They write a shorter file, explained in [From manifest to record](05-manifest.md).
+
 ## Two levels: item and version
 
 | Level | Holds | Changes when |
@@ -42,7 +44,7 @@ The registry shows the source beside each fact. It also compares declared facts 
 
 ## Example record
 
-This is an illustration, not a final format.
+This is what the registry holds after the platform has added its part. It is an illustration, not a final format.
 
 ```yaml
 item:
@@ -142,8 +144,8 @@ Clients and security need to know which models an agent relies on, because the m
 |---|---|
 | **Name and exact version** | Results from one model version don't carry over to another |
 | **What it is used for** | An agent may use a small model for simple steps and a larger one for hard steps |
-| **Provider and region** | Shows which company processes the data, and where |
-| **Data handling** | Whether the provider keeps the data or trains on it |
+| **Provider and region** | Shows which company processes the data, and where. Looked up from the approved model list |
+| **Data handling** | Whether the provider keeps the data or trains on it. Also looked up |
 | **Backup model** | Used if the main model is unavailable, and must be evaluated too |
 
 **The declaration is checked.** All model calls go through the model gateway, so the platform can compare the models declared with the models actually called. A mismatch flags the record.

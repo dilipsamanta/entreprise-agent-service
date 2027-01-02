@@ -1,6 +1,6 @@
 # 4. Building on agentregistry
 
-[Registry home](README.md) · Previous: [Kubernetes design](03-kubernetes-design.md)
+[Registry home](README.md) · Previous: [Kubernetes design](03-kubernetes-design.md) · Next: [From manifest to record](05-manifest.md)
 
 [agentregistry](https://github.com/agentregistry-dev/agentregistry) is an open-source registry for agents, MCP servers, skills, and prompts. It runs on Kubernetes and is close to what we want. This page compares it with our concept, based on its documentation and API definition rather than hands-on use.
 

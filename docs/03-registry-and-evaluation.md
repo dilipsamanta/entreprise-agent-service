@@ -30,36 +30,32 @@ A version never changes after it is listed. Changing the prompt, model, tools, o
 
 ## Example manifest
 
-Each item includes a small file describing it. This is an illustration, not a final format.
+Each team describes its item in a small file kept with its code. The platform checks it, then adds what the team can't write itself, such as test results, cost, and the production flag. This is a shortened example:
 
 ```yaml
-kind: Agent
+type: agent
 name: billing-agent
 version: 1.4.0
-owner:
-  appId: APP-1042             # the platform looks up the BU and cost center
-  support: business-hours
+appId: APP-1042               # the platform looks up the BU and cost center
 purpose: Explains charges, invoices, and payment status
-notFor:
-  - Issuing refunds
-  - Giving tax advice
 interface:
   protocol: a2a
-  input: schemas/question.json
-  output: schemas/answer.json
-data:
-  classification: confidential
-  requiresEndUserIdentity: true
-uses:
-  models: [approved-general-model]
-  tools: [retail/order-lookup@2]
+authentication:
+  endUser: required
+  permissions: [billing.read]
+models:
+  - { name: example-large, version: "2026-09" }
+architecture:
+  canChangeData: false
+dependencies:
+  tools: [retail/order-lookup@2.1.0]
 evaluation:
   testSet: tests/billing-questions.jsonl
   criteria:
-    correctAnswer: ">= 90%"
-    wrongCustomerDataShown: "0 cases"
-    highEndCostPerCall: "<= $0.30"
+    - { name: Correct answer, target: ">= 90%" }
 ```
+
+[From manifest to record](../registry/05-manifest.md) explains every part.
 
 ## Making evaluation trustworthy
 

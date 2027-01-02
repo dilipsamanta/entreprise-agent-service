@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 760" width="1400" height="760" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif"><title>From manifest to record</title><desc>A team writes a manifest. The platform checks it, tests the agent and creates a fuller registry record, which the controller turns into a gateway route.</desc><defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f2937"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="a15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker><marker id="ab45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b45309"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c3aed"/></marker><marker id="ab91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker><marker id="a5b6575" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6575"/></marker></defs>
+<rect x="0" y="0" width="1400" height="760" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="700" y="46" font-size="30" fill="#1f2937" font-weight="700" text-anchor="middle">The team writes a short file, and the platform completes it</text>
+<circle cx="210" cy="100" r="17" fill="#15803d"/>
+<text x="210" y="107" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="210" y="142" font-size="20" fill="#15803d" font-weight="700" text-anchor="middle">MANIFEST</text>
+<text x="210" y="166" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">written by the team</text>
+<path d="M40 184H340L380 224V590H40z" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/><path d="M340 184V224H380" fill="none" stroke="#15803d" stroke-width="3"/>
+<text x="60" y="246" font-size="16" fill="#5b6575" font-weight="600" text-anchor="start">Name</text>
+<text x="196" y="246" font-size="17" fill="#1f2937" font-weight="600" text-anchor="start">billing-agent 1.4.0</text>
+<text x="60" y="296" font-size="16" fill="#5b6575" font-weight="600" text-anchor="start">App ID</text>
+<text x="196" y="296" font-size="17" fill="#1f2937" font-weight="600" text-anchor="start">APP-1042</text>
+<text x="60" y="346" font-size="16" fill="#5b6575" font-weight="600" text-anchor="start">Purpose</text>
+<text x="196" y="346" font-size="17" fill="#1f2937" font-weight="600" text-anchor="start">Explains charges</text>
+<text x="60" y="396" font-size="16" fill="#5b6575" font-weight="600" text-anchor="start">Login</text>
+<text x="196" y="396" font-size="17" fill="#1f2937" font-weight="600" text-anchor="start">User, billing.read</text>
+<text x="60" y="446" font-size="16" fill="#5b6575" font-weight="600" text-anchor="start">Models</text>
+<text x="196" y="446" font-size="17" fill="#1f2937" font-weight="600" text-anchor="start">Example Large, Small</text>
+<text x="60" y="496" font-size="16" fill="#5b6575" font-weight="600" text-anchor="start">Can change data</text>
+<text x="196" y="496" font-size="17" fill="#1f2937" font-weight="600" text-anchor="start">No</text>
+<text x="60" y="546" font-size="16" fill="#5b6575" font-weight="600" text-anchor="start">Tests</text>
+<text x="196" y="546" font-size="17" fill="#1f2937" font-weight="600" text-anchor="start">200 questions</text>
+<circle cx="670" cy="100" r="17" fill="#2563eb"/>
+<text x="670" y="107" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<text x="670" y="142" font-size="20" fill="#2563eb" font-weight="700" text-anchor="middle">PLATFORM CHECKS</text>
+<text x="670" y="166" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">automatic, on every version</text>
+<rect x="500" y="184" width="340" height="88" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="530" cy="228" r="14" fill="#2563eb"/><path d="M525 228l4 4l7 -8" fill="none" stroke="#fff" stroke-width="2.6"/>
+<text x="558" y="222" font-size="19" fill="#1f2937" font-weight="700" text-anchor="start">Is the form complete?</text>
+<text x="558" y="248" font-size="16" fill="#5b6575" font-weight="400" text-anchor="start">Required fields are filled in</text>
+<rect x="500" y="288" width="340" height="88" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="530" cy="332" r="14" fill="#2563eb"/><path d="M525 332l4 4l7 -8" fill="none" stroke="#fff" stroke-width="2.6"/>
+<text x="558" y="326" font-size="19" fill="#1f2937" font-weight="700" text-anchor="start">Is the owner real?</text>
+<text x="558" y="352" font-size="16" fill="#5b6575" font-weight="400" text-anchor="start">APP-1042 is in the directory</text>
+<rect x="500" y="392" width="340" height="88" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="530" cy="436" r="14" fill="#2563eb"/><path d="M525 436l4 4l7 -8" fill="none" stroke="#fff" stroke-width="2.6"/>
+<text x="558" y="430" font-size="19" fill="#1f2937" font-weight="700" text-anchor="start">Is it safe to run?</text>
+<text x="558" y="456" font-size="16" fill="#5b6575" font-weight="400" text-anchor="start">Scans pass, models are approved</text>
+<rect x="500" y="496" width="340" height="88" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="530" cy="540" r="14" fill="#2563eb"/><path d="M525 540l4 4l7 -8" fill="none" stroke="#fff" stroke-width="2.6"/>
+<text x="558" y="534" font-size="19" fill="#1f2937" font-weight="700" text-anchor="start">Does it work?</text>
+<text x="558" y="560" font-size="16" fill="#5b6575" font-weight="400" text-anchor="start">Tests, required for production</text>
+<circle cx="1170" cy="100" r="17" fill="#1f2937"/>
+<text x="1170" y="107" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<text x="1170" y="142" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">RECORD</text>
+<text x="1170" y="166" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">stored in the registry</text>
+<rect x="980" y="184" width="380" height="406" rx="14" fill="#fff" stroke="#1f2937" stroke-width="3"/>
+<rect x="996" y="200" width="348" height="84" rx="12" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="1014" y="234" font-size="19" fill="#15803d" font-weight="700" text-anchor="start">Everything from the manifest</text>
+<text x="1014" y="262" font-size="17" fill="#5b6575" font-weight="400" text-anchor="start">marked as declared</text>
+<text x="1014" y="318" font-size="18" fill="#1f2937" font-weight="700" text-anchor="start">Added by the platform</text>
+<circle cx="1022" cy="346" r="7" fill="#7c3aed"/>
+<text x="1040" y="352" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">BU ID</text>
+<text x="1150" y="352" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">BU-020, Finance</text>
+<circle cx="1022" cy="386" r="7" fill="#2563eb"/>
+<text x="1040" y="392" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">Evaluation</text>
+<text x="1150" y="392" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">94% correct</text>
+<circle cx="1022" cy="426" r="7" fill="#2563eb"/>
+<text x="1040" y="432" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">Cost</text>
+<text x="1150" y="432" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">About $0.12 per call</text>
+<circle cx="1022" cy="466" r="7" fill="#2563eb"/>
+<text x="1040" y="472" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">Speed</text>
+<text x="1150" y="472" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">About 4 seconds</text>
+<circle cx="1022" cy="506" r="7" fill="#7c3aed"/>
+<text x="1040" y="512" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">Production</text>
+<text x="1150" y="512" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">Yes</text>
+<circle cx="1022" cy="546" r="7" fill="#7c3aed"/>
+<text x="1040" y="552" font-size="17" fill="#5b6575" font-weight="600" text-anchor="start">Visible to</text>
+<text x="1150" y="552" font-size="18" fill="#1f2937" font-weight="600" text-anchor="start">Whole organization</text>
+<path d="M384 387H494" fill="none" stroke="#15803d" stroke-width="4" stroke-linejoin="round" marker-end="url(#a15803d)"/>
+<path d="M844 387H974" fill="none" stroke="#2563eb" stroke-width="4" stroke-linejoin="round" marker-end="url(#a2563eb)"/>
+<path d="M1170 594V648" fill="none" stroke="#1f2937" stroke-width="4" stroke-linejoin="round" marker-end="url(#a1f2937)"/>
+<circle cx="1210" cy="622" r="17" fill="#1f2937"/>
+<text x="1210" y="629" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+<rect x="980" y="654" width="380" height="76" rx="14" fill="#f8fafc" stroke="#1f2937" stroke-width="3"/>
+<text x="1170" y="686" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Route on agentgateway</text>
+<text x="1170" y="712" font-size="17" fill="#5b6575" font-weight="400" text-anchor="middle">approved apps can now call it</text>
+<path d="M670 588V680H210V596" fill="none" stroke="#b91c1c" stroke-width="3" stroke-linejoin="round" marker-end="url(#ab91c1c)"/>
+<text x="440" y="712" font-size="18" fill="#b91c1c" font-weight="600" text-anchor="middle">If a check fails, the team gets a report</text>
+</svg>
